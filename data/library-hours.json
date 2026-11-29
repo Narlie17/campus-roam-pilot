@@ -1,61 +1,11 @@
 {
- "generatedAt": "2026-11-29T04:16:18.739Z",
+ "generatedAt": "2026-11-29T10:07:55.510Z",
  "source": "https://api3.libcal.com (LibCal)",
  "locations": [
   {
    "lid": 5504,
    "name": "Zach S. Henderson Library",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-23": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-24": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-25": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "open",
      "hours": [
@@ -100,6 +50,66 @@
       }
      ],
      "rendered": "9am - 6pm"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-08": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-09": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-10": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-11": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-12": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
     }
    }
   },
@@ -107,56 +117,6 @@
    "lid": 7259,
    "name": "Lane Library",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-23": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-24": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-25": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "open",
      "hours": [
@@ -226,6 +186,66 @@
       }
      ],
      "rendered": "9am - 6pm"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-08": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-09": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-10": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-11": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-12": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
     }
    }
   },
@@ -233,56 +253,6 @@
    "lid": 7287,
    "name": "Learning Commons (Armstrong)",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-23": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-24": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-25": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "open",
      "hours": [
@@ -347,6 +317,66 @@
      "status": "closed",
      "hours": [],
      "rendered": "Closed"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-08": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-09": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-10": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-11": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-12": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
     }
    }
   },
@@ -354,41 +384,6 @@
    "lid": 25872,
    "name": "Foy Music Library",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-23": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-24": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-25": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "closed",
      "hours": [],
@@ -448,6 +443,41 @@
      "status": "closed",
      "hours": [],
      "rendered": "Closed"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-08": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-09": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-10": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-11": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-12": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
     }
    }
   },
@@ -455,56 +485,6 @@
    "lid": 25873,
    "name": "East Georgia Library",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed"
-    },
-    "2026-11-23": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-24": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-25": {
-     "status": "open",
-     "hours": [
-      {
-       "from": "8am",
-       "to": "5pm"
-      }
-     ],
-     "rendered": "8am - 5pm"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "open",
      "hours": [
@@ -569,6 +549,66 @@
      "status": "closed",
      "hours": [],
      "rendered": "Closed"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-08": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-09": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-10": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-11": {
+     "status": "open",
+     "hours": [
+      {
+       "from": "8am",
+       "to": "5pm"
+      }
+     ],
+     "rendered": "8am - 5pm"
+    },
+    "2026-12-12": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
     }
    }
   },
@@ -576,41 +616,6 @@
    "lid": 13545,
    "name": "Online Chat Hours",
    "days": {
-    "2026-11-22": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-23": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-24": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-25": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-26": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-27": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
-    "2026-11-28": {
-     "status": "closed",
-     "hours": [],
-     "rendered": "Closed for Thanksgiving"
-    },
     "2026-11-29": {
      "status": "closed",
      "hours": [],
@@ -667,6 +672,41 @@
      "rendered": "9am - 4pm"
     },
     "2026-12-05": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-06": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-07": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-08": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-09": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-10": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-11": {
+     "status": "closed",
+     "hours": [],
+     "rendered": "Closed"
+    },
+    "2026-12-12": {
      "status": "closed",
      "hours": [],
      "rendered": "Closed"
