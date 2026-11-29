@@ -1,90 +1,7 @@
 {
- "generatedAt": "2026-11-28T22:00:14.185Z",
- "source": "Localist API + Eagle Engage (92) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-11-29T04:16:17.744Z",
+ "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402785497",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-11-28T14:00:00.000Z",
-   "end": "2026-11-28T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "engage-georgia-southern-football-vs-louisiana-tech",
-   "title": "Georgia Southern Football vs Louisiana Tech",
-   "start": "2026-11-28T20:30:00.000Z",
-   "end": "2026-11-29T00:30:00.000Z",
-   "allDay": false,
-   "location": "Paulson Stadium",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/georgia-southern-football-vs-louisiana-tech",
-   "types": [
-    "Free Stuff",
-    "Social Event",
-    "Sports/Fitness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "sports",
-    "fitness",
-    "social"
-   ],
-   "desc": "Come cheer on the Eagles in Paulson Stadium! Kickoff is at 3:30 PM",
-   "free": null,
-   "org": "Georgia Southern Athletics",
-   "orgUri": "georgia-southern-athletics-2",
-   "colleges": []
-  },
-  {
-   "id": "engage-southern-pride-marching-band-home-football-vs-louisiana-tech",
-   "title": "Southern Pride Marching Band (Home football vs Louisiana Tech)",
-   "start": "2026-11-29T00:00:00.000Z",
-   "end": "2026-11-29T01:01:00.000Z",
-   "allDay": false,
-   "location": "Allen E. Paulson Stadium",
-   "campus": "",
-   "url": "https://georgiasouthern.presence.io/event/southern-pride-marching-band-home-football-vs-louisiana-tech",
-   "types": [
-    "Art & Music"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "arts",
-    "music",
-    "sports",
-    "lgbtq"
-   ],
-   "desc": "Southern Pride Marching Band supporting #EagleNation in Paulson Stadium on gameday!",
-   "free": null,
-   "org": "Fred and Dinah Gretsch School of Music",
-   "orgUri": "fred-and-dinah-gretsch-school-of-music",
-   "colleges": [
-    "cah"
-   ]
-  },
   {
    "id": "54487402753735-54487402786522",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
@@ -3230,6 +3147,60 @@
    "org": "Student Government Association",
    "orgUri": "student-government-association-3",
    "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402866453",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-01-27T14:00:00.000Z",
+   "end": "2027-01-27T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "engage-burning-swamp-8",
+   "title": "Burning Swamp",
+   "start": "2027-01-27T23:30:51.000Z",
+   "end": "2027-01-28T00:30:00.000Z",
+   "allDay": false,
+   "location": "Center for Art & Theatre, Art Gallery Room 2002",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/burning-swamp-8",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "culture",
+    "arts",
+    "theatre",
+    "writing"
+   ],
+   "desc": "Details: Wednesday, January 27, 2027, 6:30 PM - 7:30 PM, Center for Art & Theatre, Art Gallery Room 2002, Statesboro Campus Burning Swamp is an open mic series hosted by the English Department! Bring a short excerpt of your own writing or share a piece by another writer that means something to you. Whether you want to…",
+   "free": null,
+   "org": "Department of English",
+   "orgUri": "department-of-english",
+   "colleges": [
+    "cah"
+   ]
   }
  ]
 }
