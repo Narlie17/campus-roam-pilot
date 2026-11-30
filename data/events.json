@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T16:21:59.793Z",
- "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-11-30T22:20:07.313Z",
+ "source": "Localist API + Eagle Engage (91) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402787547",
@@ -54,62 +54,6 @@
    "colleges": [
     "cah"
    ]
-  },
-  {
-   "id": "engage-rest-your-wings-de-stress-finals-event",
-   "title": "Rest Your Wings: De-Stress Finals Event",
-   "start": "2026-11-30T15:00:40.000Z",
-   "end": "2026-11-30T18:00:00.000Z",
-   "allDay": false,
-   "location": "Student Union Ballroom",
-   "campus": "armstrong",
-   "url": "https://georgiasouthern.presence.io/event/rest-your-wings-de-stress-finals-event",
-   "types": [
-    "Free Food",
-    "Health & Wellness",
-    "Sports/Fitness",
-    "The Eagle Experience"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "arts",
-    "clubsports",
-    "fitness",
-    "wellness",
-    "food"
-   ],
-   "desc": "Happy Finals Week! Take a break from studying and recharge during finals! Join us for an afternoon of relaxation, creativity, and food! 10 - 11 AM: Start your morning with a guided meditation session led by a Campus Recreation & Intramurals (CRI) instructor. Register through IMLeagues HERE ! 11 AM - 1 PM: Stop by our…",
-   "free": null,
-   "org": "Office of Student Engagement and Support",
-   "orgUri": "office-of-student-engagement-and-support",
-   "colleges": []
-  },
-  {
-   "id": "engage-de-stress-from-finals",
-   "title": "De-Stress From Finals",
-   "start": "2026-11-30T17:00:00.000Z",
-   "end": "2026-11-30T19:00:00.000Z",
-   "allDay": false,
-   "location": "Victor Hall ISAP Suite",
-   "campus": "",
-   "url": "https://georgiasouthern.presence.io/event/de-stress-from-finals",
-   "types": [
-    "Free Food",
-    "Social Event"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "wellness",
-    "food",
-    "social"
-   ],
-   "desc": "Take a break from finals and stop by the ISAP suite in Victor Hall for pizza, hot chocolate, cookies, and games",
-   "free": null,
-   "org": "Office of International Student Admissions and Programs",
-   "orgUri": "office-of-international-student-admissions-and-programs",
-   "colleges": []
   },
   {
    "id": "54487402753735-54487402788572",
@@ -438,6 +382,29 @@
    "org": "Georgia Southern University Libraries",
    "orgUri": "georgia-southern-university-libraries-3",
    "colleges": []
+  },
+  {
+   "id": "engage-jphcoph-maternal-and-child-health-interest-group-meeting-4",
+   "title": "JPHCOPH Maternal and Child Health Interest Group Meeting",
+   "start": "2026-12-02T20:00:00.000Z",
+   "end": "2026-12-02T21:00:00.000Z",
+   "allDay": false,
+   "location": "Hendricks Hall 3001",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/jphcoph-maternal-and-child-health-interest-group-meeting-4",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "wellness"
+   ],
+   "desc": "Speaker: Catherine Tootle, Executive Director of Freedom through Recovery (our local Recovery Community Organization) Title/Topic: Maternal Substance Abuse",
+   "free": null,
+   "org": "Jiann-Ping Hsu College of Public Health",
+   "orgUri": "jiann-ping-hsu-college-of-public-health",
+   "colleges": [
+    "jphcoph"
+   ]
   },
   {
    "id": "52613453170650-52613453179879",
