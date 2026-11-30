@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T22:03:23.058Z",
+ "generatedAt": "2026-11-30T04:36:46.055Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -726,7 +726,7 @@
     "Service",
     "Statesboro Campus"
    ],
-   "members": 17,
+   "members": 13,
    "meets": "7:30 PM · 1206 Fair Rd. 30458",
    "desc": "Christian Campus Fellowship is a non-denominational Christian ministry that provides opportunities for worship, fellowship, service, and study to the Georgia Southern community.",
    "upcoming": 0
@@ -3161,21 +3161,9 @@
     "Academic",
     "Professional"
    ],
-   "members": 3,
+   "members": 7,
    "meets": "",
    "desc": "Progressive Black Men, Inc. is a professional service organization whose purpose is to promote positive images of African American Men. Our mission is to eradicate negative stereotypes placed on people of African descen…",
-   "upcoming": 0
-  },
-  {
-   "name": "Psi Chi International Honor Society",
-   "uri": "psi-chi-international-honor-society-3",
-   "cats": [
-    "Honorary",
-    "Academic"
-   ],
-   "members": 24,
-   "meets": "5:00 pm · Virtual",
-   "desc": "Psi Chi is the International Honor Society in Psychology, founded in 1929 for the purposes of encouraging, stimulating, and maintaining excellence in scholarship, and advancing the science of psychology. Membership is o…",
    "upcoming": 0
   },
   {
@@ -3186,6 +3174,18 @@
     "Honorary"
    ],
    "members": 7,
+   "meets": "5:00 pm · Virtual",
+   "desc": "Psi Chi is the International Honor Society in Psychology, founded in 1929 for the purposes of encouraging, stimulating, and maintaining excellence in scholarship, and advancing the science of psychology. Membership is o…",
+   "upcoming": 0
+  },
+  {
+   "name": "Psi Chi International Honor Society",
+   "uri": "psi-chi-international-honor-society-3",
+   "cats": [
+    "Honorary",
+    "Academic"
+   ],
+   "members": 24,
    "meets": "5:00 pm · Virtual",
    "desc": "Psi Chi is the International Honor Society in Psychology, founded in 1929 for the purposes of encouraging, stimulating, and maintaining excellence in scholarship, and advancing the science of psychology. Membership is o…",
    "upcoming": 0
