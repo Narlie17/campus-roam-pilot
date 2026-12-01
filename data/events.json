@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:05:39.446Z",
- "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-01T22:56:12.990Z",
+ "source": "Localist API + Eagle Engage (91) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402788572",
@@ -98,51 +98,6 @@
    ],
    "desc": "Take a walk with Staff Council with a potential special guest. Come engage and share ideas with us while enjoying the breeze. You never know who may be walking by your side.",
    "free": false,
-   "colleges": []
-  },
-  {
-   "id": "engage-rest-your-wings",
-   "title": "Rest your Wings",
-   "start": "2026-12-01T17:00:20.000Z",
-   "end": "2026-12-01T19:00:00.000Z",
-   "allDay": false,
-   "location": "The JAM/ Corridor",
-   "campus": "other",
-   "url": "https://georgiasouthern.presence.io/event/rest-your-wings",
-   "types": [],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "wellness"
-   ],
-   "desc": "Take a break from finals and unwind with us! Stop by for a relaxing afternoon filled with fun activities, refreshments, and opportunities to recharge after a busy semester. Whether you want to hang out with friends, enjoy a quick activity, or simply take a moment to relax, this is your chance to de-stress and celebrat…",
-   "free": null,
-   "org": "Office of Student Engagement and Support",
-   "orgUri": "office-of-student-engagement-and-support",
-   "colleges": []
-  },
-  {
-   "id": "engage-graduation-social",
-   "title": "Graduation Social",
-   "start": "2026-12-01T18:00:55.000Z",
-   "end": "2026-12-01T20:00:00.000Z",
-   "allDay": false,
-   "location": "ISAP Lobby, Rosenwald Bldg 1051",
-   "campus": "",
-   "url": "https://georgiasouthern.presence.io/event/graduation-social",
-   "types": [
-    "Cultural Awareness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "culture",
-    "social"
-   ],
-   "desc": "A celebration of Fall 2026 graduates.",
-   "free": null,
-   "org": "Office of International Student Admissions and Programs",
-   "orgUri": "office-of-international-student-admissions-and-programs",
    "colleges": []
   },
   {
@@ -376,6 +331,27 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "engage-rest-your-wings-2",
+   "title": "Rest Your Wings",
+   "start": "2026-12-03T17:00:00.000Z",
+   "end": "2026-12-03T19:00:00.000Z",
+   "allDay": false,
+   "location": "In front of Henderson Library",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/rest-your-wings-2",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "academic"
+   ],
+   "desc": "Finals are here, and the semester is almost over! Take a well-deserved study break and join the **Office of Student Engagement and Support** in front of the library for some holiday cheer. Stop by for a cup of hot chocolate, candy reindeer treats, and a little festive fun as we celebrate making it through another seme…",
+   "free": null,
+   "org": "Office of Student Engagement and Support",
+   "orgUri": "office-of-student-engagement-and-support",
+   "colleges": []
   },
   {
    "id": "54488685510639-54488685511664",
@@ -2388,6 +2364,32 @@
    ]
   },
   {
+   "id": "engage-meet-the-greeks-6",
+   "title": "Meet The Greeks",
+   "start": "2027-01-14T22:00:41.000Z",
+   "end": "2027-01-15T00:00:00.000Z",
+   "allDay": false,
+   "location": "Student Union Ballroom",
+   "campus": "armstrong",
+   "url": "https://georgiasouthern.presence.io/event/meet-the-greeks-6",
+   "types": [
+    "Certificate: Community Engagement",
+    "Free Food"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "food",
+    "greek",
+    "environment"
+   ],
+   "desc": "Welcome to Meet the Greeks , your opportunity to explore Fraternity and Sorority Life (FSL) on the Armstrong campus of Georgia Southern! Whether you are actively looking to join a chapter or simply curious about what our FSL community has to offer, this warm and welcoming event is the perfect place to start. Come out…",
+   "free": null,
+   "org": "Office of Fraternity and Sorority Life",
+   "orgUri": "office-of-fraternity-and-sorority-life",
+   "colleges": []
+  },
+  {
    "id": "54487402753735-54487402852105",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2027-01-15T14:00:00.000Z",
@@ -3058,6 +3060,35 @@
    ]
   },
   {
+   "id": "engage-nphc-informational-2",
+   "title": "NPHC Informational",
+   "start": "2027-01-27T22:00:00.000Z",
+   "end": "2027-01-28T00:00:00.000Z",
+   "allDay": false,
+   "location": "Student Union Ballroom",
+   "campus": "armstrong",
+   "url": "https://georgiasouthern.presence.io/event/nphc-informational-2",
+   "types": [
+    "Certificate: Community Engagement",
+    "Free Food",
+    "Info Table/Session"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "food",
+    "greek",
+    "women",
+    "service",
+    "leadership"
+   ],
+   "desc": "Discover the history, values, and impact of Armstrong’s National Pan-Hellenic Council (NPHC) organizations! Join us for an opportunity to connect with chapter members, learn about each organization’s unique traditions and legacy, and explore the values of scholarship, service, leadership, sisterhood or brotherhood, an…",
+   "free": null,
+   "org": "Office of Fraternity and Sorority Life",
+   "orgUri": "office-of-fraternity-and-sorority-life",
+   "colleges": []
+  },
+  {
    "id": "engage-burning-swamp-8",
    "title": "Burning Swamp",
    "start": "2027-01-27T23:30:51.000Z",
@@ -3164,6 +3195,33 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "engage-mens-basketball-vs-old-dominion-3",
+   "title": "Men's Basketball Vs Old Dominion",
+   "start": "2027-01-30T20:00:00.000Z",
+   "end": "2027-01-30T22:00:00.000Z",
+   "allDay": false,
+   "location": "Jack and Ruth Ann Hill convocation center",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/mens-basketball-vs-old-dominion-3",
+   "types": [
+    "Free Stuff",
+    "Social Event",
+    "Sports/Fitness"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "sports",
+    "fitness",
+    "social"
+   ],
+   "desc": "GATA GAME Show A Day full full of Jeopardy, Family Feud, & Wheel of Fortune, while we battle the Monarchs!",
+   "free": null,
+   "org": "Georgia Southern Athletics",
+   "orgUri": "georgia-southern-athletics-2",
+   "colleges": []
   }
  ]
 }

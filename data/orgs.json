@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T17:05:39.809Z",
+ "generatedAt": "2026-12-01T22:56:13.316Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -820,7 +820,7 @@
     "Social Fraternities and Sororities",
     "Armstrong Campus"
    ],
-   "members": 9,
+   "members": 12,
    "meets": "4:30pm · On-Campus",
    "desc": "Social Fraternities and Sororities | Armstrong CampusThe National Panhellenic Conference is the umbrella group for 26 national sororities. The Armstrong Panhellenic Council consists of two Panhellenic Chapters: Alpha Si…",
    "upcoming": 0
@@ -2608,7 +2608,7 @@
    "members": 6,
    "meets": "",
    "desc": "The mission of the Office of Fraternity and Sorority Life at Georgia Southern University is to enhance student development by creating an environment that fosters and supports leadership, civic engagement, brotherhood/s…",
-   "upcoming": 4
+   "upcoming": 6
   },
   {
    "name": "Office of Global Engagement",
@@ -2649,7 +2649,7 @@
    "members": 67,
    "meets": "",
    "desc": "International Student Admissions and Programs(ISAP) champions and supports the international student community of GS. ISAP seeks to recruit, retain and graduate international students while broadening global awareness o…",
-   "upcoming": 1
+   "upcoming": 0
   },
   {
    "name": "Office of Leadership and Community Engagement",
@@ -3517,7 +3517,7 @@
     "Armstrong Campus",
     "Social Fraternities and Sororities"
    ],
-   "members": 5,
+   "members": 6,
    "meets": "7:00pm · University Hall",
    "desc": "In 1898, stepping out on a path from Farmville, Virginia, eight young women away from home and family, found each other and began their journey in friendship. These women shared a special bond as friends who regarded ea…",
    "upcoming": 0
@@ -3939,7 +3939,7 @@
     "Service",
     "Academic"
    ],
-   "members": 48,
+   "members": 47,
    "meets": "5:00 PM · Room 3022 Nursing/Chemistry Building",
    "desc": "SNAs goal is to provide an education and supportive environment for students who are currently studying or are preparing to study nursing. The organization leads activities in the local community to promote health and w…",
    "upcoming": 0
