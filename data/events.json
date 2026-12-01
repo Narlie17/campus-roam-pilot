@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T11:29:01.785Z",
- "source": "Localist API + Eagle Engage (91) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-01T17:05:39.446Z",
+ "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402788572",
@@ -29,32 +29,6 @@
    "colleges": [
     "parker"
    ]
-  },
-  {
-   "id": "engage-stress-less-for-finals-pop-up-library",
-   "title": "Stress less for finals Pop-Up Library",
-   "start": "2026-12-01T15:00:00.000Z",
-   "end": "2026-12-01T17:00:00.000Z",
-   "allDay": false,
-   "location": "Lane Library",
-   "campus": "armstrong",
-   "url": "https://georgiasouthern.presence.io/event/stress-less-for-finals-pop-up-library",
-   "types": [
-    "Free Stuff",
-    "GS Libraries",
-    "Info Table/Session"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "academic",
-    "wellness"
-   ],
-   "desc": "A pop-up library where students take a snowflake with encouraging words and learn about the library resources available to them.",
-   "free": null,
-   "org": "Georgia Southern University Libraries",
-   "orgUri": "georgia-southern-university-libraries-3",
-   "colleges": []
   },
   {
    "id": "54417508848756-54417508848757",
@@ -3033,6 +3007,27 @@
    "org": "Student Government Association",
    "orgUri": "student-government-association-3",
    "colleges": []
+  },
+  {
+   "id": "engage-interest-meeting-15",
+   "title": "Interest Meeting",
+   "start": "2027-01-26T23:00:00.000Z",
+   "end": "2027-01-27T00:00:00.000Z",
+   "allDay": false,
+   "location": "Interdisciplinary Academic Building room 2030",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/interest-meeting-15",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [],
+   "desc": "Our Interest Meeting is for us to tell everyone about us and who and what we are. To get notice of those who are interested in becoming a member of The Golden Sensation.",
+   "free": null,
+   "org": "The Golden Sensation",
+   "orgUri": "the-golden-sensation",
+   "colleges": [
+    "cah"
+   ]
   },
   {
    "id": "54487402753735-54487402866453",
