@@ -1,130 +1,7 @@
 {
- "generatedAt": "2026-12-01T22:56:12.990Z",
- "source": "Localist API + Eagle Engage (91) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-02T05:26:19.559Z",
+ "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402788572",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-01T14:00:00.000Z",
-   "end": "2026-12-01T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54417508848756-54417508848757",
-   "title": "Staff Council Walk and Talk (Armstrong)",
-   "start": "2026-12-01T17:00:00.000Z",
-   "end": "2026-12-01T18:00:00.000Z",
-   "allDay": false,
-   "location": "meet and end at Starbucks",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/staff-council-walk-and-talk-armstrong-7410",
-   "types": [],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Take a walk with Staff Council with a potential special guest. Come engage and share ideas with us while enjoying the breeze. You never know who may be walking by your side.",
-   "free": false,
-   "colleges": []
-  },
-  {
-   "id": "54417520190449-54417520191474",
-   "title": "Staff Council Walk and Talk (Liberty)",
-   "start": "2026-12-01T17:00:00.000Z",
-   "end": "2026-12-01T18:00:00.000Z",
-   "allDay": false,
-   "location": "meet and end at the Front counter",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/staff-council-walk-and-talk-liberty-3199",
-   "types": [],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Take a walk with Staff Council with a potential special guest. Come engage and share ideas with us while enjoying the breeze. You never know who may be walking by your side.",
-   "free": false,
-   "colleges": []
-  },
-  {
-   "id": "54417502289108-54417502290133",
-   "title": "Staff Council Walk and Talk (Statesboro Campus)",
-   "start": "2026-12-01T17:00:00.000Z",
-   "end": "2026-12-01T18:00:00.000Z",
-   "allDay": false,
-   "location": "Rotunda",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/staff-council-walk-and-talk-statesboro-campus-6690",
-   "types": [],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Take a walk with Staff Council with a potential special guest. Come engage and share ideas with us while enjoying the breeze. You never know who may be walking by your side.",
-   "free": false,
-   "colleges": []
-  },
-  {
-   "id": "54417515168327-54417515168328",
-   "title": "Staff Council Walk and Talk (Swainsboro)",
-   "start": "2026-12-01T17:00:00.000Z",
-   "end": "2026-12-01T18:00:00.000Z",
-   "allDay": false,
-   "location": "meet and end at the Coffee shop at Gambrell building",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/staff-council-walk-and-talk-swainsboro-508",
-   "types": [],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "food"
-   ],
-   "desc": "Take a walk with Staff Council with a potential special guest. Come engage and share ideas with us while enjoying the breeze. You never know who may be walking by your side.",
-   "free": false,
-   "colleges": []
-  },
-  {
-   "id": "engage-cozy-nights-and-calm-vibes",
-   "title": "Cozy Nights and Calm Vibes",
-   "start": "2026-12-01T23:00:00.000Z",
-   "end": "2026-12-02T02:00:00.000Z",
-   "allDay": false,
-   "location": "Student Union Ballroom",
-   "campus": "armstrong",
-   "url": "https://georgiasouthern.presence.io/event/cozy-nights-and-calm-vibes",
-   "types": [],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "academic",
-    "engineering",
-    "music",
-    "wellness",
-    "food"
-   ],
-   "desc": "Get ready to relax and recharge at Cozy Nights & Calm Vibes on Tuesday, December 1st from 6–9 PM in the Student Union Ballroom! Join us for a cozy night designed to help you take a break, unwind, and prepare for finals. Looking to relax? Enjoy massage chairs, headphones, calming music, and comfortable spaces throughou…",
-   "free": null,
-   "org": "University Programming Board - Armstrong Campus",
-   "orgUri": "university-programming-board-armstrong-campus-3",
-   "colleges": []
-  },
   {
    "id": "54487402753735-54487402789597",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
@@ -3173,6 +3050,60 @@
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2027-01-29T14:00:00.000Z",
    "end": "2027-01-29T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "51276828211664-51276828212690",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-01-30T05:00:00.000Z",
+   "end": "2027-01-30T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402869528",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-01-30T14:00:00.000Z",
+   "end": "2027-01-30T19:30:00.000Z",
    "allDay": false,
    "location": "Nessmith-Lane Center (Statesboro Campus)",
    "campus": "statesboro",
