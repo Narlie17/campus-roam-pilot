@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:16:59.825Z",
+ "generatedAt": "2026-12-02T23:02:36.824Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -1546,7 +1546,7 @@
     "Statesboro Campus",
     "Campus Department"
    ],
-   "members": 6,
+   "members": 7,
    "meets": "",
    "desc": "The Office of First- and Second-Year Programs provide new students with the academic and social resources needed to successfully transition to college life and progress towards degree completion.",
    "upcoming": 0
@@ -1751,7 +1751,7 @@
    "members": 32,
    "meets": "",
    "desc": "The Zach S. Henderson Library serves more than 4,000 people daily with resources that support a comprehensive array of degrees, disciplines, research activity and learning objectives. With more than 400 hard-wired compu…",
-   "upcoming": 1
+   "upcoming": 0
   },
   {
    "name": "Georgia Southern University Museum",
@@ -2086,7 +2086,7 @@
    "members": 1,
    "meets": "",
    "desc": "The mission of the Jiann-Ping Hsu College of Public Health (JPHCOPH) is to improve health, eliminate health disparities and health inequities of rural communities and underserved populations globally through excellence…",
-   "upcoming": 1
+   "upcoming": 0
   },
   {
    "name": "Justice & Law Society",

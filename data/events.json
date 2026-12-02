@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T17:16:59.514Z",
- "source": "Localist API + Eagle Engage (89) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-02T23:02:36.544Z",
+ "source": "Localist API + Eagle Engage (87) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402789597",
@@ -31,30 +31,6 @@
    ]
   },
   {
-   "id": "engage-pop-into-finals-prepared-tabling",
-   "title": "Pop Into Finals Prepared Tabling",
-   "start": "2026-12-02T17:30:00.000Z",
-   "end": "2026-12-02T19:30:00.000Z",
-   "allDay": false,
-   "location": "Student Union Porch",
-   "campus": "armstrong",
-   "url": "https://georgiasouthern.presence.io/event/pop-into-finals-prepared-tabling",
-   "types": [
-    "Free Food"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "wellness",
-    "food"
-   ],
-   "desc": "Pop Into Finals Prepared is a finals support tabling event designed to encourage students as they prepare for final exams. Students can stop by the FSL table to receive a bag of popcorn and a stress ball while connecting with FSL staff and taking a quick break from end of semester stress!",
-   "free": null,
-   "org": "Office of Fraternity and Sorority Life",
-   "orgUri": "office-of-fraternity-and-sorority-life",
-   "colleges": []
-  },
-  {
    "id": "54549523352251-54549523353276",
    "title": "Census Celebration Info Session",
    "start": "2026-12-02T18:00:00.000Z",
@@ -81,57 +57,6 @@
    "colleges": []
   },
   {
-   "id": "engage-brain-booth-special-event-mindful-chair-yoga-workshop-25",
-   "title": "Brain Booth Special Event: Mindful Chair Yoga Workshop",
-   "start": "2026-12-02T19:00:00.000Z",
-   "end": "2026-12-02T19:45:00.000Z",
-   "allDay": false,
-   "location": "Statesboro Campus, Henderson Library, 2nd Floor Brain Booth",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/brain-booth-special-event-mindful-chair-yoga-workshop-25",
-   "types": [
-    "Free Food",
-    "GS Libraries",
-    "Health & Wellness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "academic",
-    "fitness",
-    "wellness",
-    "food"
-   ],
-   "desc": "Join us at the Henderson Library Brain Booth for Mindful Chair Yoga and enjoy the wellness benefits of this workshop. Chair yoga is an easy-to-practice form of yoga that has been shown to reduce stress, improve balance, increase flexibility, and channel self-awareness. Chair yoga requires no prior knowledge of yoga an…",
-   "free": null,
-   "org": "Georgia Southern University Libraries",
-   "orgUri": "georgia-southern-university-libraries-3",
-   "colleges": []
-  },
-  {
-   "id": "engage-jphcoph-maternal-and-child-health-interest-group-meeting-4",
-   "title": "JPHCOPH Maternal and Child Health Interest Group Meeting",
-   "start": "2026-12-02T20:00:00.000Z",
-   "end": "2026-12-02T21:00:00.000Z",
-   "allDay": false,
-   "location": "Hendricks Hall 3001",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/jphcoph-maternal-and-child-health-interest-group-meeting-4",
-   "types": [],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "wellness"
-   ],
-   "desc": "Speaker: Catherine Tootle, Executive Director of Freedom through Recovery (our local Recovery Community Organization) Title/Topic: Maternal Substance Abuse",
-   "free": null,
-   "org": "Jiann-Ping Hsu College of Public Health",
-   "orgUri": "jiann-ping-hsu-college-of-public-health",
-   "colleges": [
-    "jphcoph"
-   ]
-  },
-  {
    "id": "52613453170650-52613453179879",
    "title": "SHRM Certification Prep+",
    "start": "2026-12-02T23:00:00.000Z",
@@ -152,6 +77,35 @@
    "desc": "Earning your SHRM-CP or SHRM-SCP credential sets you apart as an expert in the HR field and a strategic partner in your organization. This program is designed to help you: Deepen your HR knowledge and leadership skills Increase your chances of passing the SHRM-CP or SHRM-SCP exam Strengthen your value and impact in to…",
    "free": false,
    "colleges": []
+  },
+  {
+   "id": "54664815578925-54674382141553",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-03T05:00:00.000Z",
+   "end": "2026-12-03T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
   },
   {
    "id": "54487402753735-54487402791646",
@@ -227,6 +181,35 @@
    "colleges": []
   },
   {
+   "id": "54664815578925-54674382142578",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-04T05:00:00.000Z",
+   "end": "2026-12-04T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "54487402753735-54487402792671",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2026-12-04T14:00:00.000Z",
@@ -278,6 +261,35 @@
    "lon": -81.780489,
    "colleges": [
     "cosm"
+   ]
+  },
+  {
+   "id": "54664815578925-54674382143603",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-05T05:00:00.000Z",
+   "end": "2026-12-05T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
    ]
   },
   {
@@ -388,6 +400,35 @@
    "colleges": []
   },
   {
+   "id": "54664815578925-54674382144628",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-06T05:00:00.000Z",
+   "end": "2026-12-06T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "54487402753735-54487402794721",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2026-12-06T14:00:00.000Z",
@@ -413,6 +454,35 @@
    "lon": -81.783089,
    "colleges": [
     "parker"
+   ]
+  },
+  {
+   "id": "54664815578925-54674382145653",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-07T05:00:00.000Z",
+   "end": "2026-12-07T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
    ]
   },
   {
@@ -553,6 +623,35 @@
    "colleges": []
   },
   {
+   "id": "54664815578925-54674382147702",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-08T05:00:00.000Z",
+   "end": "2026-12-08T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "54487402753735-54487402796771",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2026-12-08T14:00:00.000Z",
@@ -609,6 +708,58 @@
    "colleges": []
   },
   {
+   "id": "54674286660421-54674298130723",
+   "title": "Fall 2026 Undergraduate Commencement - Savannah",
+   "start": "2026-12-08T18:00:00.000Z",
+   "end": "2026-12-08T19:00:00.000Z",
+   "allDay": false,
+   "location": "Enmarket Arena",
+   "campus": "armstrong",
+   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-undergraduate-commencement-savannah",
+   "types": [
+    "Academic Calendar / University Closures"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [],
+   "desc": "Ceremony for undergraduate students in all colleges, any campus, hosted at Enmarket Arena in Savannah.",
+   "free": false,
+   "lat": 32.074644,
+   "lon": -81.111233,
+   "colleges": [
+    "grad"
+   ]
+  },
+  {
+   "id": "54664815578925-54674382148727",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-09T05:00:00.000Z",
+   "end": "2026-12-09T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "54487402753735-54487402797796",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2026-12-09T14:00:00.000Z",
@@ -634,6 +785,27 @@
    "lon": -81.783089,
    "colleges": [
     "parker"
+   ]
+  },
+  {
+   "id": "54674322552147-54674342987314",
+   "title": "Fall 2026 Graduate Commencement - Statesboro",
+   "start": "2026-12-09T18:00:00.000Z",
+   "end": "2026-12-09T19:00:00.000Z",
+   "allDay": false,
+   "location": "Jack and Ruth Ann Hill Convocation Center",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-graduate-commencement-statesboro",
+   "types": [
+    "Academic Calendar / University Closures"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [],
+   "desc": "Ceremony for all graduate students in all colleges, any campus, hosted at the Jack and Ruth Ann Hill Convocation Center in Statesboro.",
+   "free": false,
+   "colleges": [
+    "grad"
    ]
   },
   {
@@ -682,6 +854,35 @@
    "desc": "Earning your SHRM-CP or SHRM-SCP credential sets you apart as an expert in the HR field and a strategic partner in your organization. This program is designed to help you: Deepen your HR knowledge and leadership skills Increase your chances of passing the SHRM-CP or SHRM-SCP exam Strengthen your value and impact in to…",
    "free": false,
    "colleges": []
+  },
+  {
+   "id": "54664815578925-54674382149752",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-10T05:00:00.000Z",
+   "end": "2026-12-10T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
   },
   {
    "id": "51276827316642-51276827317667",
@@ -737,6 +938,29 @@
    ]
   },
   {
+   "id": "54674299961115-54674320474678",
+   "title": "Fall 2026 Undergraduate Commencement - Statesboro",
+   "start": "2026-12-10T18:00:00.000Z",
+   "end": "2026-12-10T19:00:00.000Z",
+   "allDay": false,
+   "location": "Allen E. Paulson Stadium (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-undergraduate-commencement-statesboro",
+   "types": [
+    "Academic Calendar / University Closures"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [],
+   "desc": "Ceremony for undergraduate students in all colleges, any campus, hosted at Paulson Stadium in Statesboro.",
+   "free": false,
+   "lat": 32.412158,
+   "lon": -81.783155,
+   "colleges": [
+    "grad"
+   ]
+  },
+  {
    "id": "54291926390815-54291926392864",
    "title": "Santa GUS - Statesboro 2026",
    "start": "2026-12-10T23:00:00.000Z",
@@ -760,6 +984,35 @@
    "lat": 32.414551,
    "lon": -81.790802,
    "colleges": []
+  },
+  {
+   "id": "54664815578925-54674382150777",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-11T05:00:00.000Z",
+   "end": "2026-12-11T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
   },
   {
    "id": "51276827316642-51276827319716",
@@ -812,6 +1065,35 @@
    "lon": -81.783089,
    "colleges": [
     "parker"
+   ]
+  },
+  {
+   "id": "54664815578925-54674382152826",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-12T05:00:00.000Z",
+   "end": "2026-12-12T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
    ]
   },
   {
@@ -923,6 +1205,35 @@
    "colleges": []
   },
   {
+   "id": "54664815578925-54674382153851",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-13T05:00:00.000Z",
+   "end": "2026-12-13T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "51276827316642-51276827324838",
    "title": "Visit Enchanting Christmas Markets | Georgia Southern Alumni and Friends Travel Program",
    "start": "2026-12-13T05:00:00.000Z",
@@ -973,6 +1284,35 @@
    "lon": -81.783089,
    "colleges": [
     "parker"
+   ]
+  },
+  {
+   "id": "54664815578925-54674382155900",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-14T05:00:00.000Z",
+   "end": "2026-12-14T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
    ]
   },
   {
@@ -1029,6 +1369,35 @@
    ]
   },
   {
+   "id": "54664815578925-54674382156925",
+   "title": "Performing Arts Center Food Drive",
+   "start": "2026-12-15T05:00:00.000Z",
+   "end": "2026-12-15T06:00:00.000Z",
+   "allDay": true,
+   "location": "Performing Arts Center (PAC), Ticket Office",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
+   "types": [
+    "Outreach / Community Education"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "education",
+    "arts",
+    "food",
+    "service"
+   ],
+   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "cah",
+    "coe"
+   ]
+  },
+  {
    "id": "51276827316642-51276827329960",
    "title": "Visit Enchanting Christmas Markets | Georgia Southern Alumni and Friends Travel Program",
    "start": "2026-12-15T05:00:00.000Z",
@@ -1080,6 +1449,29 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "54674542211312-54674542212337",
+   "title": "Staff Council Holiday Drop-In",
+   "start": "2026-12-15T19:00:00.000Z",
+   "end": "2026-12-15T21:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/staff-council-holiday-drop-in",
+   "types": [
+    "Arts, Culture and Entertainment"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "food",
+    "social"
+   ],
+   "desc": "Georgia Southern Staff Council invites our staff to join us for a holiday celebration! Drop in as your schedule allows to join us for food and games (while supplies last). Armstrong CampusDec. 15 @ 2-4 p.m., Student Union BallroomLiberty CampusDec. 15Statesboro CampusDec. 16 @ 2-4 p.m., Russell Union BallroomEast Geor…",
+   "free": false,
+   "colleges": []
   },
   {
    "id": "engage-georgia-southern-womens-basketball-vs-college-of-charleston-2",
@@ -1190,6 +1582,29 @@
    ]
   },
   {
+   "id": "54674542211312-54674542213362",
+   "title": "Staff Council Holiday Drop-In",
+   "start": "2026-12-16T19:00:00.000Z",
+   "end": "2026-12-16T21:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/staff-council-holiday-drop-in",
+   "types": [
+    "Arts, Culture and Entertainment"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "food",
+    "social"
+   ],
+   "desc": "Georgia Southern Staff Council invites our staff to join us for a holiday celebration! Drop in as your schedule allows to join us for food and games (while supplies last). Armstrong CampusDec. 15 @ 2-4 p.m., Student Union BallroomLiberty CampusDec. 15Statesboro CampusDec. 16 @ 2-4 p.m., Russell Union BallroomEast Geor…",
+   "free": false,
+   "colleges": []
+  },
+  {
    "id": "52613453170650-52613453180905",
    "title": "SHRM Certification Prep+",
    "start": "2026-12-16T23:00:00.000Z",
@@ -1291,6 +1706,29 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "54674542211312-54674542214387",
+   "title": "Staff Council Holiday Drop-In",
+   "start": "2026-12-17T19:00:00.000Z",
+   "end": "2026-12-17T21:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/staff-council-holiday-drop-in",
+   "types": [
+    "Arts, Culture and Entertainment"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "food",
+    "social"
+   ],
+   "desc": "Georgia Southern Staff Council invites our staff to join us for a holiday celebration! Drop in as your schedule allows to join us for food and games (while supplies last). Armstrong CampusDec. 15 @ 2-4 p.m., Student Union BallroomLiberty CampusDec. 15Statesboro CampusDec. 16 @ 2-4 p.m., Russell Union BallroomEast Geor…",
+   "free": false,
+   "colleges": []
   },
   {
    "id": "51276827316642-51276827344299",
