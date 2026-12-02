@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:30:49.699Z",
+ "generatedAt": "2026-12-02T17:16:59.825Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -1751,7 +1751,7 @@
    "members": 32,
    "meets": "",
    "desc": "The Zach S. Henderson Library serves more than 4,000 people daily with resources that support a comprehensive array of degrees, disciplines, research activity and learning objectives. With more than 400 hard-wired compu…",
-   "upcoming": 2
+   "upcoming": 1
   },
   {
    "name": "Georgia Southern University Museum",
@@ -1824,7 +1824,7 @@
     "Statesboro Campus",
     "Spiritual"
    ],
-   "members": 18,
+   "members": 19,
    "meets": "7PM · Foy Music Building (Room 4030)",
    "desc": "Gospel Choir at Georgia Southern exists to unite students of all backgrounds through music no matter what level of experience. Gospel Choir at Georgia Southern provides a sense of community for its members and promotes…",
    "upcoming": 0
@@ -3333,7 +3333,7 @@
     "Professional",
     "Special Interest"
    ],
-   "members": 23,
+   "members": 24,
    "meets": "Baja: 6:00pm Formula: 6:00pm · Carruth Building Room 1012/1015",
    "desc": "Professional | Special Interest | Statesboro CampusEagle Motorsports is a great way to develop your engineering mindset, as well as test and apply theories from courses in real world settings. In our shop, you can hone…",
    "upcoming": 0
@@ -3722,7 +3722,7 @@
     "Statesboro Campus",
     "Student Affairs Sponsored"
    ],
-   "members": 83,
+   "members": 82,
    "meets": "",
    "desc": "Student Affairs Sponsored | Statesboro Campus",
    "upcoming": 6

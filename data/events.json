@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:30:49.214Z",
- "source": "Localist API + Eagle Engage (90) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-02T17:16:59.514Z",
+ "source": "Localist API + Eagle Engage (89) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402789597",
@@ -29,34 +29,6 @@
    "colleges": [
     "parker"
    ]
-  },
-  {
-   "id": "engage-brain-booth-special-event-mindful-chair-yoga-workshop-24",
-   "title": "Brain Booth Special Event: Mindful Chair Yoga Workshop",
-   "start": "2026-12-02T16:00:00.000Z",
-   "end": "2026-12-02T16:45:00.000Z",
-   "allDay": false,
-   "location": "Statesboro Campus, Henderson Library, 2nd Floor Brain Booth",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/brain-booth-special-event-mindful-chair-yoga-workshop-24",
-   "types": [
-    "Free Food",
-    "GS Libraries",
-    "Health & Wellness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "academic",
-    "fitness",
-    "wellness",
-    "food"
-   ],
-   "desc": "Join us at the Henderson Library Brain Booth for Mindful Chair Yoga and enjoy the wellness benefits of this workshop. Chair yoga is an easy-to-practice form of yoga that has been shown to reduce stress, improve balance, increase flexibility, and channel self-awareness. Chair yoga requires no prior knowledge of yoga an…",
-   "free": null,
-   "org": "Georgia Southern University Libraries",
-   "orgUri": "georgia-southern-university-libraries-3",
-   "colleges": []
   },
   {
    "id": "engage-pop-into-finals-prepared-tabling",
@@ -363,6 +335,32 @@
    ]
   },
   {
+   "id": "54594925681835-54594925681836",
+   "title": "GARDEN WORKSHOP - Winter Holiday Wreath Making",
+   "start": "2026-12-05T18:00:00.000Z",
+   "end": "2026-12-05T19:00:00.000Z",
+   "allDay": false,
+   "location": "Botanic Garden (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/garden-workshop-winter-holiday-wreath-making",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "fashion",
+    "outdoors",
+    "environment"
+   ],
+   "desc": "Celebrate the holiday season by creating a one-of-a-kind holiday wreath inspired by the beauty of winter landscapes. In this hands-on make-and-take workshop, participants will learn the basics of wreath design while incorporating a mix of evergreen foliage, natural botanical accents, and decorative materials. Leave wi…",
+   "free": false,
+   "lat": 32.420825,
+   "lon": -81.77389,
+   "colleges": []
+  },
+  {
    "id": "engage-mens-basketball-vs-john-c-smith",
    "title": "Men's Basketball Vs John C. Smith",
    "start": "2026-12-05T18:00:00.000Z",
@@ -581,6 +579,34 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "54594943290504-54594943290505",
+   "title": "THE YAUPON REVIVAL: WILD CAFFEINE AND THE SOUTHERN LANDSCAPE",
+   "start": "2026-12-08T17:00:00.000Z",
+   "end": "2026-12-08T18:00:00.000Z",
+   "allDay": false,
+   "location": "Botanic Garden (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/the-yaupon-revival-wild-caffeine-and-the-southern-landscape",
+   "types": [
+    "Arts, Culture and Entertainment"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "career",
+    "science",
+    "arts",
+    "outdoors",
+    "food",
+    "environment"
+   ],
+   "desc": "Long before coffee became America's morning ritual, Indigenous peoples and early settlers brewed yaupon holly—the only naturally caffeinated plant native to North America. Discover the fascinating history, horticultural beauty, and wildlife value of this remarkable native shrub while sampling modern yaupon teas and le…",
+   "free": false,
+   "lat": 32.420825,
+   "lon": -81.77389,
+   "colleges": []
   },
   {
    "id": "54487402753735-54487402797796",
