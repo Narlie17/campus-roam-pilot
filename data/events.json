@@ -1,83 +1,7 @@
 {
- "generatedAt": "2026-12-02T23:02:36.544Z",
+ "generatedAt": "2026-12-03T05:34:05.519Z",
  "source": "Localist API + Eagle Engage (87) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402789597",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-02T14:00:00.000Z",
-   "end": "2026-12-02T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54549523352251-54549523353276",
-   "title": "Census Celebration Info Session",
-   "start": "2026-12-02T18:00:00.000Z",
-   "end": "2026-12-02T19:00:00.000Z",
-   "allDay": false,
-   "location": "Williams Center (Statesboro Campus), Multipurpose Room 2047",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/census-celebration-info-session",
-   "types": [
-    "Information Sessions",
-    "Recognition"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "business",
-    "social"
-   ],
-   "desc": "The Division of Enrollment, Marketing and Student Success will host a Census Celebration Info Session. The presentation will provide an overview of our final official fall enrollment numbers and a Strategic Enrollment Plan (SEP) progress update. President Marrero will kick us off with opening remarks.",
-   "free": false,
-   "lat": 32.424132,
-   "lon": -81.779917,
-   "colleges": []
-  },
-  {
-   "id": "52613453170650-52613453179879",
-   "title": "SHRM Certification Prep+",
-   "start": "2026-12-02T23:00:00.000Z",
-   "end": "2026-12-03T02:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/shrm-certification-prep",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "leadership"
-   ],
-   "desc": "Earning your SHRM-CP or SHRM-SCP credential sets you apart as an expert in the HR field and a strategic partner in your organization. This program is designed to help you: Deepen your HR knowledge and leadership skills Increase your chances of passing the SHRM-CP or SHRM-SCP exam Strengthen your value and impact in to…",
-   "free": false,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382141553",
    "title": "Performing Arts Center Food Drive",
@@ -3617,6 +3541,60 @@
    "org": "Georgia Southern Athletics",
    "orgUri": "georgia-southern-athletics-2",
    "colleges": []
+  },
+  {
+   "id": "51276828211664-51276828213715",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-01-31T05:00:00.000Z",
+   "end": "2027-01-31T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402870553",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-01-31T14:00:00.000Z",
+   "end": "2027-01-31T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
   }
  ]
 }

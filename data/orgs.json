@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T23:02:36.824Z",
+ "generatedAt": "2026-12-03T05:34:05.737Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -602,7 +602,7 @@
     "Campus Department",
     "Armstrong Campus"
    ],
-   "members": 50,
+   "members": 51,
    "meets": "",
    "desc": "Campus Recreation and Intramurals is THE preeminent provider of fun and exciting recreation activities. We offer a wide variety of programs and services in Statesboro and Savanah, including intramural and club sports, f…",
    "upcoming": 0
@@ -2406,7 +2406,7 @@
     "Statesboro Campus",
     "Special Interest"
    ],
-   "members": 2,
+   "members": 5,
    "meets": "Monday/Tuesdays 1800-2000, Thursdays 1830-2000 · Combatives Room, RAC",
    "desc": "The purpose of this organization is to create an Army Combatives organization that develops leaders in their physical and mental toughness. We hope to instill in our members a strong foundation in basic modern army comb…",
    "upcoming": 0
@@ -3748,6 +3748,18 @@
    "members": 12,
    "meets": "6:00 pm - 8:00 pm · On-Campus",
    "desc": "We are a robotics club open to anyone at Georgia Southern University who is interested in robotics. We are currently putting together teams within the club to build sumo robots that will eventually compete against each…",
+   "upcoming": 0
+  },
+  {
+   "name": "Southern Slides Trombone Association",
+   "uri": "southern-slides-trombone-association",
+   "cats": [
+    "Statesboro Campus",
+    "Creative & Performing Arts"
+   ],
+   "members": 1,
+   "meets": "3:00PM · Foy Building",
+   "desc": "The Southern Slides Trombone Association is an organization dedicated to promoting excellence in trombone performance while fostering a strong community of musicians who share a passion for the instrument. Centered arou…",
    "upcoming": 0
   },
   {
