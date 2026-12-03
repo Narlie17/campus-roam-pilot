@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:40:22.576Z",
+ "generatedAt": "2026-12-03T17:20:50.922Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -1962,7 +1962,7 @@
    "members": 643,
    "meets": "5:30 · IAB 1012",
    "desc": "The Honors Student Organization (HSO) is open to all honors students at Georgia Southern. HSO is dedicated to providing honors students with opportunities to get involved on and off campus though volunteering, campus ev…",
-   "upcoming": 1
+   "upcoming": 0
   },
   {
    "name": "Institute for Operations Research and the Management Sciences",
@@ -3299,6 +3299,17 @@
    "members": 22,
    "meets": "On-Campus/Virtual",
    "desc": "Restoring the Breach, Inc. is an organization on Georgia Southern University, Statesboro campus. In this organization we stand as one to uplift our community and students around campus. Our main focus is to make a diffe…",
+   "upcoming": 0
+  },
+  {
+   "name": "Royal Gen Campus Ministry",
+   "uri": "royal-gen-campus-ministry",
+   "cats": [
+    "Spiritual"
+   ],
+   "members": 0,
+   "meets": "",
+   "desc": "The purpose of RoyalGen is to uplift and empower young people from all walks of life by providing a deeper understanding of the word of God. We aim to create a supportive, inclusive community that fosters fellowship, gr…",
    "upcoming": 0
   },
   {
@@ -4796,6 +4807,19 @@
    "members": 11,
    "meets": "7:20pm · Interdisciplinary Academic Building",
    "desc": "Zeta Phi Beta Sorority Inc. is a non-profit 501(c)(7) organization that is divided into eight intercontinental regions and 800+ Chapters located in the USA, Africa, Europe, Asia and the Caribbean. The membership of Zeta…",
+   "upcoming": 0
+  },
+  {
+   "name": "Zeta Phi Beta Sorority, Inc., Iota Tau Chapter",
+   "uri": "zeta-phi-beta-sorority-inc-iota-tau-chapter-2",
+   "cats": [
+    "Armstrong Campus",
+    "Social Fraternities and Sororities",
+    "Cultural"
+   ],
+   "members": 0,
+   "meets": "",
+   "desc": "Academic | Cultural | Professional | Service | Social Fraternities and Sororities | Armstrong Campus",
    "upcoming": 0
   },
   {
