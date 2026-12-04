@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:20:49.834Z",
+ "generatedAt": "2026-12-04T22:07:54.253Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -4318,6 +4318,18 @@
    "members": 11,
    "meets": "Armstrong: 6:00 pm | Statesboro: 6:15 pm · On-Campus",
    "desc": "This Is Your Sign is a club that helps students learn the history and culture of American Sign Language! We meet on the Armstrong and Satesboro campuses. The meeting time for the Armstrong campus is 6:00 pm. The meeting…",
+   "upcoming": 0
+  },
+  {
+   "name": "Transfer and Non-Traditional Student Org",
+   "uri": "transfer-and-non-traditional-student-org",
+   "cats": [
+    "Statesboro Campus",
+    "Special Interest"
+   ],
+   "members": 2,
+   "meets": "",
+   "desc": "The purpose of this organization is to provide a community for students that are transferring in, a non-traditional student, or even fully online. Providing resources and support to students as they get adjusted to the…",
    "upcoming": 0
   },
   {
