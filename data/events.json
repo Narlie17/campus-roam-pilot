@@ -1,59 +1,7 @@
 {
- "generatedAt": "2026-12-03T22:55:46.248Z",
+ "generatedAt": "2026-12-04T04:35:48.543Z",
  "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402791646",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-03T14:00:00.000Z",
-   "end": "2026-12-03T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54488685510639-54488685511664",
-   "title": "Barry Joyner Retirement Reception",
-   "start": "2026-12-03T19:30:00.000Z",
-   "end": "2026-12-03T21:30:00.000Z",
-   "allDay": false,
-   "location": "Jack and Ruth Ann Hill Convocation Center",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/barry-joyner-retirement-reception",
-   "types": [
-    "Recognition"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "science",
-    "wellness"
-   ],
-   "desc": "Please Join Us for a retirement reception honoring Barry Joyner, Ph.D. Hosted by the Department of Health Sciences and Kinesiology and the Waters College of Health Professions. December 3, 2026 2:30 - 4:30 p.m. Jack and Ruth Ann Hill Convocation Center",
-   "free": false,
-   "lat": 32.405866,
-   "lon": -81.782931,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382142578",
    "title": "Performing Arts Center Food Drive",
@@ -3589,6 +3537,83 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "51276828211664-51276828214740",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-01T05:00:00.000Z",
+   "end": "2027-02-01T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402871578",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-01T14:00:00.000Z",
+   "end": "2027-02-01T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "engage-southern-leaders-current-member-meeting-4",
+   "title": "Southern Leaders Current Member Meeting",
+   "start": "2027-02-01T23:00:16.000Z",
+   "end": "2027-02-02T00:00:00.000Z",
+   "allDay": false,
+   "location": "Williams Center Multi-Purpose Room",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/southern-leaders-current-member-meeting-4",
+   "types": [
+    "Leadership Development"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "leadership"
+   ],
+   "desc": "Southern Leaders come together to discuss the Southern Leaders Program, including upcoming events, policies, procedures, and leadership opportunities.",
+   "free": null,
+   "org": "Southern Leaders",
+   "orgUri": "southern-leaders-2",
+   "colleges": []
   }
  ]
 }

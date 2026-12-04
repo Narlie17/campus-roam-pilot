@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:55:49.024Z",
+ "generatedAt": "2026-12-04T04:35:48.891Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -208,7 +208,7 @@
     "Academic",
     "Professional"
    ],
-   "members": 73,
+   "members": 74,
    "meets": "7:00 PM · Engineering Building (Room 2117)",
    "desc": "Academic | Campus-Department Sponsored | Professional | Service | Statesboro CampusThe mission of the ASCE Chapter is to assist Civil Engineering Students at GSU by facilitating valuable networking and relationships wit…",
    "upcoming": 0
@@ -1959,7 +1959,7 @@
     "Statesboro Campus",
     "Special Interest"
    ],
-   "members": 643,
+   "members": 644,
    "meets": "5:30 · IAB 1012",
    "desc": "The Honors Student Organization (HSO) is open to all honors students at Georgia Southern. HSO is dedicated to providing honors students with opportunities to get involved on and off campus though volunteering, campus ev…",
    "upcoming": 0
@@ -3108,7 +3108,7 @@
     "Professional",
     "Armstrong Campus"
    ],
-   "members": 24,
+   "members": 25,
    "meets": "",
    "desc": "The Pre-Medical Association is dedicated to helping its members matriculate into medical school. The group does this by providing opportunities to talk to medical students, serve the community, and partake in philanthro…",
    "upcoming": 0
@@ -3768,7 +3768,7 @@
     "Statesboro Campus",
     "Creative & Performing Arts"
    ],
-   "members": 3,
+   "members": 4,
    "meets": "3:00PM · Foy Building",
    "desc": "The Southern Slides Trombone Association is an organization dedicated to promoting excellence in trombone performance while fostering a strong community of musicians who share a passion for the instrument. Centered arou…",
    "upcoming": 0
@@ -4148,7 +4148,7 @@
     "Sports",
     "Cultural"
    ],
-   "members": 16,
+   "members": 15,
    "meets": "",
    "desc": "The Blue Print is a student-led spirit and performance organization centered around stomp and shake cheer, school spirit, leadership, and community. Our organization provides students with the opportunity to develop the…",
    "upcoming": 0
@@ -4831,6 +4831,17 @@
    "members": 0,
    "meets": "",
    "desc": "Academic | Cultural | Professional | Service | Social Fraternities and Sororities | Armstrong Campus",
+   "upcoming": 0
+  },
+  {
+   "name": "Zeta Phi Beta Sorority, Incorporated Iota Tau, Armstrong",
+   "uri": "zeta-phi-beta-sorority-incorporated-iota-tau-armstrong",
+   "cats": [
+    "Armstrong Campus"
+   ],
+   "members": 2,
+   "meets": "",
+   "desc": "A community conscious, action oriented organization. Zeta Phi Beta Sorority, Incorporated was founded on January 16,1920 on the campus of Howard University. The Iota Tau Chapter was founded on May 15, 2009.",
    "upcoming": 0
   },
   {
