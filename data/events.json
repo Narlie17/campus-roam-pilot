@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T16:01:36.660Z",
- "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-05T22:01:11.267Z",
+ "source": "Localist API + Eagle Engage (94) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402793696",
@@ -80,33 +80,6 @@
    "free": false,
    "lat": 32.420825,
    "lon": -81.77389,
-   "colleges": []
-  },
-  {
-   "id": "engage-mens-basketball-vs-john-c-smith",
-   "title": "Men's Basketball Vs John C. Smith",
-   "start": "2026-12-05T18:00:00.000Z",
-   "end": "2026-12-05T20:00:00.000Z",
-   "allDay": false,
-   "location": "Jack and Ruth Ann Hill convocation center",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/mens-basketball-vs-john-c-smith",
-   "types": [
-    "Free Stuff",
-    "Social Event",
-    "Sports/Fitness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "sports",
-    "fitness",
-    "social"
-   ],
-   "desc": "Youth Day Bring the whole family to The Hill on December 5 for Youth Day, where our future Eagles will bring BIG energy, cheer on Georgia Southern, and make unforgettable game-day memories!",
-   "free": null,
-   "org": "Georgia Southern Athletics",
-   "orgUri": "georgia-southern-athletics-2",
    "colleges": []
   },
   {
