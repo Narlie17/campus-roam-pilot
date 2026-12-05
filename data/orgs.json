@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:07:54.253Z",
+ "generatedAt": "2026-12-05T04:22:37.784Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -4658,6 +4658,19 @@
    "members": 65,
    "meets": "",
    "desc": "An organization that empowers and leads women through professional development and community engagement",
+   "upcoming": 0
+  },
+  {
+   "name": "Women in Sports and Empowerment",
+   "uri": "women-in-sports-and-empowerment",
+   "cats": [
+    "Special Interest",
+    "Statesboro Campus",
+    "Professional"
+   ],
+   "members": 3,
+   "meets": "6pm-7pm · On- Campus",
+   "desc": "Women in Sports and Empowerment (WISE) will be a club open to students who have a future career interest in the sports field. This can range from a variety of fields such as sports medicine, sports media, sports managem…",
    "upcoming": 0
   },
   {

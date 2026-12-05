@@ -1,61 +1,7 @@
 {
- "generatedAt": "2026-12-04T22:07:53.994Z",
+ "generatedAt": "2026-12-05T04:22:37.473Z",
  "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402792671",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-04T14:00:00.000Z",
-   "end": "2026-12-04T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54425612091786-54425612092811",
-   "title": "Planetarium Presents: Let It Snow",
-   "start": "2026-12-04T23:00:00.000Z",
-   "end": "2026-12-05T02:00:00.000Z",
-   "allDay": false,
-   "location": "Math/Physics Building (Statesboro Campus), 2000",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/planetarium-presents-let-it-snow-492",
-   "types": [
-    "Arts, Culture and Entertainment"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "science",
-    "arts"
-   ],
-   "desc": "Come experience a full dome show at the Georgia Southern Planetarium! We will be showing our full dome show Let It Snow! 12/4 @ 6:00 pm, 6:45 pm, 7:30 pm, 8:15 pm 12/5 @ 9:30 am, 10:15 am, 11 am, 11:45 am Tickets Available: 11/20/2026 Features a variety of festive classics from Frank Sinatra and Chuck Berry to Burl Iv…",
-   "free": false,
-   "lat": 32.4261,
-   "lon": -81.780489,
-   "colleges": [
-    "cosm"
-   ]
-  },
   {
    "id": "54664815578925-54674382143603",
    "title": "Performing Arts Center Food Drive",
@@ -3585,6 +3531,86 @@
    "org": "Southern Leaders",
    "orgUri": "southern-leaders-2",
    "colleges": []
+  },
+  {
+   "id": "51276828211664-51276828215765",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-02T05:00:00.000Z",
+   "end": "2027-02-02T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402872603",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-02T14:00:00.000Z",
+   "end": "2027-02-02T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "engage-going-far-with-an-english-major-berry-aldridge",
+   "title": "Going Far with an English Major: Berry Aldridge",
+   "start": "2027-02-02T23:30:12.000Z",
+   "end": "2027-02-03T00:30:00.000Z",
+   "allDay": false,
+   "location": "Zoom Registration: https://georgiasouthern.zoom.us/meeting/register/mwLfkqcTSviQ-frmFjLltA",
+   "campus": "other",
+   "url": "https://georgiasouthern.presence.io/event/going-far-with-an-english-major-berry-aldridge",
+   "types": [
+    "Virtual"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "career",
+    "culture"
+   ],
+   "desc": "Details: Tuesday, February 2, 2027, 6:30 PM - 7:30 PM, Zoom Join the Georgia Southern Department of English for an inspiring conversation with 2016 alumnus Berry Aldridge. As Director of Recruiting for Banana Ball and a Real Estate Agent, he will share practical insights on how to leverage your degree into a dynamic,…",
+   "free": null,
+   "org": "Department of English",
+   "orgUri": "department-of-english",
+   "colleges": [
+    "cah"
+   ]
   }
  ]
 }
