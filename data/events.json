@@ -1,87 +1,7 @@
 {
- "generatedAt": "2026-12-05T22:01:11.267Z",
+ "generatedAt": "2026-12-06T04:16:55.908Z",
  "source": "Localist API + Eagle Engage (94) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402793696",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-05T14:00:00.000Z",
-   "end": "2026-12-05T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54425612091786-54425612094860",
-   "title": "Planetarium Presents: Let It Snow",
-   "start": "2026-12-05T14:30:00.000Z",
-   "end": "2026-12-05T17:15:00.000Z",
-   "allDay": false,
-   "location": "Math/Physics Building (Statesboro Campus), 2000",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/planetarium-presents-let-it-snow-492",
-   "types": [
-    "Arts, Culture and Entertainment"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "science",
-    "arts"
-   ],
-   "desc": "Come experience a full dome show at the Georgia Southern Planetarium! We will be showing our full dome show Let It Snow! 12/4 @ 6:00 pm, 6:45 pm, 7:30 pm, 8:15 pm 12/5 @ 9:30 am, 10:15 am, 11 am, 11:45 am Tickets Available: 11/20/2026 Features a variety of festive classics from Frank Sinatra and Chuck Berry to Burl Iv…",
-   "free": false,
-   "lat": 32.4261,
-   "lon": -81.780489,
-   "colleges": [
-    "cosm"
-   ]
-  },
-  {
-   "id": "54594925681835-54594925681836",
-   "title": "GARDEN WORKSHOP - Winter Holiday Wreath Making",
-   "start": "2026-12-05T18:00:00.000Z",
-   "end": "2026-12-05T19:00:00.000Z",
-   "allDay": false,
-   "location": "Botanic Garden (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/garden-workshop-winter-holiday-wreath-making",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "fashion",
-    "outdoors",
-    "environment"
-   ],
-   "desc": "Celebrate the holiday season by creating a one-of-a-kind holiday wreath inspired by the beauty of winter landscapes. In this hands-on make-and-take workshop, participants will learn the basics of wreath design while incorporating a mix of evergreen foliage, natural botanical accents, and decorative materials. Leave wi…",
-   "free": false,
-   "lat": 32.420825,
-   "lon": -81.77389,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382144628",
    "title": "Performing Arts Center Food Drive",
@@ -3555,6 +3475,109 @@
    "colleges": [
     "cah"
    ]
+  },
+  {
+   "id": "51276828211664-51276828216790",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-03T05:00:00.000Z",
+   "end": "2027-02-03T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402874652",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-03T14:00:00.000Z",
+   "end": "2027-02-03T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "engage-mens-basketball-vs-marshall-4",
+   "title": "Men's Basketball Vs Marshall",
+   "start": "2027-02-04T00:00:00.000Z",
+   "end": "2027-02-04T02:00:00.000Z",
+   "allDay": false,
+   "location": "Jack and Ruth Ann Hill convocation center",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/mens-basketball-vs-marshall-4",
+   "types": [
+    "Free Stuff",
+    "Social Event",
+    "Sports/Fitness"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "sports",
+    "fitness",
+    "social"
+   ],
+   "desc": "House of Hoops Get ready to bring the energy to The Hill! Doors open at 6 PM for House of Hoops, featuring exciting in-game basketball activities and nonstop Eagle action. Be there, be loud, and cheer on your Eagles! Giveaway: GUS Bomber Jacket",
+   "free": null,
+   "org": "Georgia Southern Athletics",
+   "orgUri": "georgia-southern-athletics-2",
+   "colleges": []
+  },
+  {
+   "id": "engage-tryout-workshop-clinic",
+   "title": "Tryout Workshop/Clinic",
+   "start": "2027-02-04T01:00:00.000Z",
+   "end": "2027-02-04T03:00:00.000Z",
+   "allDay": false,
+   "location": "RAC room 2105",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/tryout-workshop-clinic",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "academic",
+    "fitness"
+   ],
+   "desc": "We will be preparing dancers for the upcoming tryouts and season.",
+   "free": null,
+   "org": "The Golden Sensation",
+   "orgUri": "the-golden-sensation",
+   "colleges": []
   }
  ]
 }
