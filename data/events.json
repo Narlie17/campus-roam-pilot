@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-12-06T22:03:31.693Z",
+ "generatedAt": "2026-12-07T04:35:18.149Z",
  "source": "Localist API + Eagle Engage (94) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402794721",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-06T14:00:00.000Z",
-   "end": "2026-12-06T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
   {
    "id": "54664815578925-54674382145653",
    "title": "Performing Arts Center Food Drive",
@@ -3545,6 +3517,110 @@
     "fitness"
    ],
    "desc": "We will be preparing dancers for the upcoming tryouts and season.",
+   "free": null,
+   "org": "The Golden Sensation",
+   "orgUri": "the-golden-sensation",
+   "colleges": []
+  },
+  {
+   "id": "51276828211664-51276828216791",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-04T05:00:00.000Z",
+   "end": "2027-02-04T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402875677",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-04T14:00:00.000Z",
+   "end": "2027-02-04T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "53444804799146-53444804800171",
+   "title": "Piano in the Arts",
+   "start": "2027-02-05T00:30:00.000Z",
+   "end": "2027-02-05T02:00:00.000Z",
+   "allDay": false,
+   "location": "Fine Arts Auditorium (Armstrong Campus), 165",
+   "campus": "armstrong",
+   "url": "https://calendar.georgiasouthern.edu/event/piano-in-the-arts-3513",
+   "types": [
+    "Arts, Culture and Entertainment"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "music",
+    "social"
+   ],
+   "desc": "This series is dedicated to showcasing the versatility of the piano through a series of unique concerts that incorporate many genres of music. In addition to the concerts, Piano in the Arts is devoted to providing educational experiences for students outside the traditional classroom. Many of the pianists and guest ar…",
+   "free": true,
+   "lat": 31.980388,
+   "lon": -81.164779,
+   "colleges": [
+    "cah"
+   ]
+  },
+  {
+   "id": "engage-tryout-workshop-clinic-2",
+   "title": "Tryout Workshop/clinic",
+   "start": "2027-02-05T01:00:00.000Z",
+   "end": "2027-02-05T03:00:00.000Z",
+   "allDay": false,
+   "location": "RAC room 1002 dance studio",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/tryout-workshop-clinic-2",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "academic",
+    "dance",
+    "fitness"
+   ],
+   "desc": "We will be preparing dancers for tryouts and the upcoming season",
    "free": null,
    "org": "The Golden Sensation",
    "orgUri": "the-golden-sensation",
