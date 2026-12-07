@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T16:25:39.650Z",
- "source": "Localist API + Eagle Engage (94) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-07T22:21:04.022Z",
+ "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
  "events": [
   {
    "id": "54487402753735-54487402795746",
@@ -54,63 +54,6 @@
    "desc": "Get ready to take the next step from student to Georgia Southern alum! You’ve put in the hard work, and now it’s time to celebrate all you’ve accomplished. Join us for a celebration featuring Dolan's BBQ, exclusive alumni swag, and a chance to win a diploma frame to proudly display your achievement. Graduating student…",
    "free": true,
    "colleges": []
-  },
-  {
-   "id": "engage-georgia-southern-womens-basketball-vs-charleston-southern",
-   "title": "Georgia Southern Women's Basketball vs. Charleston Southern",
-   "start": "2026-12-07T15:00:00.000Z",
-   "end": "2026-12-07T18:00:00.000Z",
-   "allDay": false,
-   "location": "Jack and Ruth Ann Hill Convocation Center",
-   "campus": "statesboro",
-   "url": "https://georgiasouthern.presence.io/event/georgia-southern-womens-basketball-vs-charleston-southern",
-   "types": [
-    "Free Stuff",
-    "Social Event",
-    "Sports/Fitness"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "sports",
-    "fitness",
-    "women",
-    "social"
-   ],
-   "desc": "Field Trip Day Are you ready for thousands of screaming kids back at Hanner?! We are!",
-   "free": null,
-   "org": "Georgia Southern Athletics",
-   "orgUri": "georgia-southern-athletics-2",
-   "colleges": []
-  },
-  {
-   "id": "engage-medical-laboratory-sciences-class-of-2026-professional-pinning-ceremony",
-   "title": "Medical Laboratory Sciences Class of 2026 Professional Pinning Ceremony",
-   "start": "2026-12-07T18:00:00.000Z",
-   "end": "2026-12-07T20:00:00.000Z",
-   "allDay": false,
-   "location": "Student Union Ballroom",
-   "campus": "armstrong",
-   "url": "https://georgiasouthern.presence.io/event/medical-laboratory-sciences-class-of-2026-professional-pinning-ceremony",
-   "types": [
-    "Career Development",
-    "First Generation College Students"
-   ],
-   "depts": [],
-   "source": "engage",
-   "tags": [
-    "career",
-    "premed",
-    "science",
-    "firstgen"
-   ],
-   "desc": "The Medical Laboratory Science Program celebrates its Class of 2026.",
-   "free": null,
-   "org": "Department of Clinical Sciences",
-   "orgUri": "department-of-clinical-sciences",
-   "colleges": [
-    "cosm"
-   ]
   },
   {
    "id": "54541717377329-54541717377330",
@@ -2298,6 +2241,37 @@
    "colleges": []
   },
   {
+   "id": "engage-eastside-pajama-jam",
+   "title": "Eastside Pajama Jam",
+   "start": "2027-01-15T23:00:00.000Z",
+   "end": "2027-01-16T01:30:00.000Z",
+   "allDay": false,
+   "location": "JAM Gym B324",
+   "campus": "other",
+   "url": "https://georgiasouthern.presence.io/event/eastside-pajama-jam",
+   "types": [
+    "Art & Music",
+    "Free Food",
+    "Free Stuff"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "arts",
+    "music",
+    "clubsports",
+    "fitness",
+    "food"
+   ],
+   "desc": "Get ready for the ultimate cozy night out on campus at the Eastside Pajama Jam ! Hosted by the Georgia Southern University Office of Student Activities, this high-energy evening brings students together for great music, fun activities, and relaxed hangout vibes—all while wearing your favorite outside pajamas.",
+   "free": null,
+   "org": "Office of Student Activities",
+   "orgUri": "office-of-student-activities-3",
+   "colleges": [
+    "cah"
+   ]
+  },
+  {
    "id": "54487402753735-54487402854154",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2027-01-16T14:00:00.000Z",
@@ -3443,6 +3417,30 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "engage-cream-it-plan-it-soar-into-it-vision-board",
+   "title": "Dream It. Plan It. Soar Into Your Vision Board",
+   "start": "2027-02-03T19:30:32.000Z",
+   "end": "2027-02-03T21:00:00.000Z",
+   "allDay": false,
+   "location": "B324 JAM Gym",
+   "campus": "other",
+   "url": "https://georgiasouthern.presence.io/event/cream-it-plan-it-soar-into-it-vision-board",
+   "types": [
+    "Free Stuff"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "dance",
+    "fitness"
+   ],
+   "desc": "This event is about making your vision come true. To start things off, we will create vision boards that represent our goals, dreams, and aspirations. With that being said, this event is all about putting your dreams into perspective, setting goals, and taking the necessary steps to make them happen. It's about lookin…",
+   "free": null,
+   "org": "Office of Student Activities",
+   "orgUri": "office-of-student-activities-3",
+   "colleges": []
   },
   {
    "id": "engage-mens-basketball-vs-marshall-4",

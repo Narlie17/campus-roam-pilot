@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:25:39.981Z",
+ "generatedAt": "2026-12-07T22:21:04.362Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -602,7 +602,7 @@
     "Campus Department",
     "Armstrong Campus"
    ],
-   "members": 51,
+   "members": 52,
    "meets": "",
    "desc": "Campus Recreation and Intramurals is THE preeminent provider of fun and exciting recreation activities. We offer a wide variety of programs and services in Statesboro and Savanah, including intramural and club sports, f…",
    "upcoming": 0
@@ -761,7 +761,7 @@
    "cats": [
     "Creative & Performing Arts"
    ],
-   "members": 41,
+   "members": 40,
    "meets": "5:30-7:30 · Annex II",
    "desc": "Club Mud Savannah is a space where those at any experience level can create within the medium of clay in a community and peer oriented learning environment. With a membership that gains access to the ceramic studio, Clu…",
    "upcoming": 0
@@ -930,7 +930,7 @@
     "Creative & Performing Arts",
     "Statesboro Campus"
    ],
-   "members": 2,
+   "members": 5,
    "meets": "5:30pm · Newton Building Lounge Room 2224A",
    "desc": "Creative Writing Club Statesboro is a safe space for anyone who enjoys writing, fun meetings, and a chance to make new friends and build community.",
    "upcoming": 0
@@ -1090,7 +1090,7 @@
    "members": 7,
    "meets": "",
    "desc": "Welcome to the Department of Clinical Sciences located on Georgia Southern University Armstrong Campus in Savannah, Georgia. The department offers undergraduate and accredited graduate programs in rehabilitation science…",
-   "upcoming": 1
+   "upcoming": 0
   },
   {
    "name": "Department of Communication Arts",
@@ -1725,7 +1725,7 @@
    "members": 43,
    "meets": "",
    "desc": "The official page of the Georgia Southern Eagles and the Georgia Southern Athletic Department. Follow along for upcoming games and events, game information, and more!",
-   "upcoming": 22
+   "upcoming": 21
   },
   {
    "name": "Georgia Southern University",
@@ -2482,7 +2482,7 @@
     "Professional",
     "Cultural"
    ],
-   "members": 16,
+   "members": 17,
    "meets": "6:00 PM · On Campus",
    "desc": "The National Council of Negro Women chapter at Georgia Southern University is an organization of many well-established organizations. We aim to enlighten and inspire women and men on our campus and in our community. It…",
    "upcoming": 0
@@ -2529,7 +2529,7 @@
     "Cultural",
     "Professional"
    ],
-   "members": 55,
+   "members": 56,
    "meets": "6:00 PM -7:30 PM · On-Campus",
    "desc": "The National Society of Black Women in Medicine (NSBWM) is a dynamic organization founded in 2017 at Florida State University by Amber Balkcom and Ashlei Phillips. NSBWM aims to enhance the recruitment and retention of…",
    "upcoming": 0
@@ -2714,7 +2714,7 @@
    "members": 30,
    "meets": "",
    "desc": "The Office of Student Activities supports the mission of Georgia Southern University by providing and enhancing diverse involvement opportunities beyond the classroom. In a student-centered and engaging environment, we…",
-   "upcoming": 3
+   "upcoming": 6
   },
   {
    "name": "Office of Student Conduct",
