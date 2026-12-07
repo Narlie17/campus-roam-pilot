@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:38:24.446Z",
+ "generatedAt": "2026-12-07T16:25:39.981Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -921,6 +921,18 @@
    "members": 19,
    "meets": "12pm - 1:30pm · The Writing Center at the Armstrong Library",
    "desc": "A space for writers or anyone interested in creative writing! Join us for events such as workshops, discussions, writing challenges, and other creative events! Whether you are new to the hobby, or looking to improve you…",
+   "upcoming": 0
+  },
+  {
+   "name": "Creative Writing Club Statesboro",
+   "uri": "creative-writing-club-statesboro",
+   "cats": [
+    "Creative & Performing Arts",
+    "Statesboro Campus"
+   ],
+   "members": 2,
+   "meets": "5:30pm · Newton Building Lounge Room 2224A",
+   "desc": "Creative Writing Club Statesboro is a safe space for anyone who enjoys writing, fun meetings, and a chance to make new friends and build community.",
    "upcoming": 0
   },
   {
