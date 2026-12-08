@@ -1,36 +1,7 @@
 {
- "generatedAt": "2026-12-08T10:25:14.244Z",
- "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-08T16:25:36.129Z",
+ "source": "Localist API + Eagle Engage (99) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54664815578925-54674382147702",
-   "title": "Performing Arts Center Food Drive",
-   "start": "2026-12-08T05:00:00.000Z",
-   "end": "2026-12-08T06:00:00.000Z",
-   "allDay": true,
-   "location": "Performing Arts Center (PAC), Ticket Office",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
-   "types": [
-    "Outreach / Community Education"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "education",
-    "arts",
-    "food",
-    "service"
-   ],
-   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "cah",
-    "coe"
-   ]
-  },
   {
    "id": "54487402753735-54487402796771",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
