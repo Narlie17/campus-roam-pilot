@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:25:36.129Z",
+ "generatedAt": "2026-12-08T22:13:15.475Z",
  "source": "Localist API + Eagle Engage (99) · https://calendar.georgiasouthern.edu",
  "events": [
   {
@@ -3539,6 +3539,35 @@
    "colleges": [
     "parker"
    ]
+  },
+  {
+   "id": "engage-georgia-southern-womens-basketball-vs-mac-opponent",
+   "title": "Georgia Southern Women's Basketball vs. MAC Opponent",
+   "start": "2027-02-06T18:00:00.000Z",
+   "end": "2027-02-06T21:00:00.000Z",
+   "allDay": false,
+   "location": "Jack and Ruth Ann Hill Convocation Center",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/georgia-southern-womens-basketball-vs-mac-opponent",
+   "types": [
+    "Free Stuff",
+    "Social Event",
+    "Sports/Fitness"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "theatre",
+    "sports",
+    "fitness",
+    "women",
+    "social"
+   ],
+   "desc": "National Girls and Women's in Sports Day / Alumni Day This Celebration inspires girls and women to play and be active, to realize their full power. We'll be recognizing and highlighting our women's sports teams, coaches, administrators & We'll also be welcoming/recognizing all former Eagles basketball alums! Giveaway:…",
+   "free": null,
+   "org": "Georgia Southern Athletics",
+   "orgUri": "georgia-southern-athletics-2",
+   "colleges": []
   }
  ]
 }
