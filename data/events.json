@@ -1,87 +1,7 @@
 {
- "generatedAt": "2026-12-07T22:21:04.022Z",
+ "generatedAt": "2026-12-08T04:26:09.544Z",
  "source": "Localist API + Eagle Engage (95) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402795746",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-07T14:00:00.000Z",
-   "end": "2026-12-07T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54541797847838-54541797847839",
-   "title": "Countdown to Commencement - Armstrong Campus",
-   "start": "2026-12-07T15:00:00.000Z",
-   "end": "2026-12-07T17:00:00.000Z",
-   "allDay": false,
-   "location": "Memorial College Center (MCC) near Chick-Fil-A dining area",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/countdown-to-commencement-armstrong-campus",
-   "types": [
-    "University Advancement",
-    "Alumni",
-    "Eagle Engage"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "dance",
-    "food",
-    "social"
-   ],
-   "desc": "Get ready to take the next step from student to Georgia Southern alum! You’ve put in the hard work, and now it’s time to celebrate all you’ve accomplished. Join us for a celebration featuring Dolan's BBQ, exclusive alumni swag, and a chance to win a diploma frame to proudly display your achievement. Graduating student…",
-   "free": true,
-   "colleges": []
-  },
-  {
-   "id": "54541717377329-54541717377330",
-   "title": "Countdown to Commencement - Statesboro Campus",
-   "start": "2026-12-07T20:00:00.000Z",
-   "end": "2026-12-07T22:00:00.000Z",
-   "allDay": false,
-   "location": "Williams Center (Statesboro Campus), Multipurpose Room",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/countdown-to-commencement-statesboro-campus",
-   "types": [
-    "University Advancement",
-    "Alumni",
-    "Eagle Engage"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "dance",
-    "food",
-    "social"
-   ],
-   "desc": "Get ready to take the next step from student to Georgia Southern alum! You’ve put in the hard work, and now it’s time to celebrate all you’ve accomplished. Join us for a celebration featuring Dolan's BBQ, exclusive alumni swag, and a chance to win a diploma frame to proudly display your achievement. Graduating student…",
-   "free": true,
-   "lat": 32.424132,
-   "lon": -81.779917,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382147702",
    "title": "Performing Arts Center Food Drive",
@@ -962,14 +882,14 @@
    "colleges": []
   },
   {
-   "id": "53931616462810-53931616463835",
+   "id": "53947658153382-53947658154407",
    "title": "Jim Curry presents John Denver’s: A Rocky Mountain Christmas",
    "start": "2026-12-16T00:30:00.000Z",
    "end": "2026-12-16T01:30:00.000Z",
    "allDay": false,
    "location": "Performing Arts Center (PAC)",
    "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas",
+   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas-8431",
    "types": [
     "Arts, Culture and Entertainment"
    ],
@@ -3594,6 +3514,60 @@
    "org": "The Golden Sensation",
    "orgUri": "the-golden-sensation",
    "colleges": []
+  },
+  {
+   "id": "51276828211664-51276828218840",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-05T05:00:00.000Z",
+   "end": "2027-02-05T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402876702",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-05T14:00:00.000Z",
+   "end": "2027-02-05T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
   }
  ]
 }
