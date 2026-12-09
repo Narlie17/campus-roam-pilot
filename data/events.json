@@ -1,86 +1,7 @@
 {
- "generatedAt": "2026-12-08T22:13:15.475Z",
- "source": "Localist API + Eagle Engage (99) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-09T04:50:30.728Z",
+ "source": "Localist API + Eagle Engage (100) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402796771",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-08T14:00:00.000Z",
-   "end": "2026-12-08T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54594943290504-54594943290505",
-   "title": "THE YAUPON REVIVAL: WILD CAFFEINE AND THE SOUTHERN LANDSCAPE",
-   "start": "2026-12-08T17:00:00.000Z",
-   "end": "2026-12-08T18:00:00.000Z",
-   "allDay": false,
-   "location": "Botanic Garden (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/the-yaupon-revival-wild-caffeine-and-the-southern-landscape",
-   "types": [
-    "Arts, Culture and Entertainment"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "career",
-    "science",
-    "arts",
-    "outdoors",
-    "food",
-    "environment"
-   ],
-   "desc": "Long before coffee became America's morning ritual, Indigenous peoples and early settlers brewed yaupon holly—the only naturally caffeinated plant native to North America. Discover the fascinating history, horticultural beauty, and wildlife value of this remarkable native shrub while sampling modern yaupon teas and le…",
-   "free": false,
-   "lat": 32.420825,
-   "lon": -81.77389,
-   "colleges": []
-  },
-  {
-   "id": "54674286660421-54674298130723",
-   "title": "Fall 2026 Undergraduate Commencement - Savannah",
-   "start": "2026-12-08T18:00:00.000Z",
-   "end": "2026-12-08T19:00:00.000Z",
-   "allDay": false,
-   "location": "Enmarket Arena",
-   "campus": "armstrong",
-   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-undergraduate-commencement-savannah",
-   "types": [
-    "Academic Calendar / University Closures"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Ceremony for undergraduate students in all colleges, any campus, hosted at Enmarket Arena in Savannah.",
-   "free": false,
-   "lat": 32.074644,
-   "lon": -81.111233,
-   "colleges": [
-    "grad"
-   ]
-  },
   {
    "id": "54664815578925-54674382148727",
    "title": "Performing Arts Center Food Drive",
@@ -2418,6 +2339,29 @@
    "colleges": []
   },
   {
+   "id": "engage-4-1-pathway-and-ma-information-session",
+   "title": "4 + 1 Pathway and MA information session",
+   "start": "2027-01-20T22:30:10.000Z",
+   "end": "2027-01-20T23:30:00.000Z",
+   "allDay": false,
+   "location": "IAB 2029",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/4-1-pathway-and-ma-information-session",
+   "types": [
+    "Career Development"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "career"
+   ],
+   "desc": "Considering graduate school in History? Come to the information session on January 20, at 5:30 in IAB 2029.",
+   "free": null,
+   "org": "Department of History",
+   "orgUri": "department-of-history",
+   "colleges": []
+  },
+  {
    "id": "54487402753735-54487402859279",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2027-01-21T14:00:00.000Z",
@@ -3541,6 +3485,60 @@
    ]
   },
   {
+   "id": "51276828211664-51276828219865",
+   "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
+   "start": "2027-02-06T05:00:00.000Z",
+   "end": "2027-02-06T06:00:00.000Z",
+   "allDay": true,
+   "location": "Costa Rica",
+   "campus": "",
+   "url": "https://calendar.georgiasouthern.edu/event/visit-tropical-costa-rica-georgia-southern-alumni-and-friends-travel-program",
+   "types": [
+    "Arts, Culture and Entertainment",
+    "University Advancement",
+    "Alumni"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "arts",
+    "animals",
+    "black",
+    "politics"
+   ],
+   "desc": "Join alumni and friends in Tropical Costa Rica on January 29 – February 6, 2027. Lush forests and stunning waterfalls… rumbling volcanoes and endless coastlines… Costa Rica is a paradise teeming with exotic plants and incredible animals. Savor breathtaking beauty and fine sandy beaches. All trips are open to all who w…",
+   "free": false,
+   "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402877727",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-06T14:00:00.000Z",
+   "end": "2027-02-06T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
    "id": "engage-georgia-southern-womens-basketball-vs-mac-opponent",
    "title": "Georgia Southern Women's Basketball vs. MAC Opponent",
    "start": "2027-02-06T18:00:00.000Z",
@@ -3568,6 +3566,29 @@
    "org": "Georgia Southern Athletics",
    "orgUri": "georgia-southern-athletics-2",
    "colleges": []
+  },
+  {
+   "id": "engage-80th-annual-miss-georgia-southern-scholarship-competition",
+   "title": "80th Annual Miss Georgia Southern Scholarship Competition",
+   "start": "2027-02-06T23:00:00.000Z",
+   "end": "2027-02-07T02:00:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Performing Arts Center",
+   "campus": "statesboro",
+   "url": "https://georgiasouthern.presence.io/event/80th-annual-miss-georgia-southern-scholarship-competition",
+   "types": [],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "arts"
+   ],
+   "desc": "Miss Georgia Southern Scholarship Competition is a scholarship pageant where students will compete for the crown and a chance to represent Georgia Southern University on the way to the Miss America Competition.",
+   "free": null,
+   "org": "University Programming Board - Statesboro Campus",
+   "orgUri": "university-programming-board-statesboro-campus-4",
+   "colleges": [
+    "cah"
+   ]
   }
  ]
 }
