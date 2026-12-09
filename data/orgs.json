@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:01:57.940Z",
+ "generatedAt": "2026-12-09T16:57:22.355Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -459,6 +459,19 @@
    "members": 8,
    "meets": "",
    "desc": "The purpose of BOGS is to foster opportunities for networking, socialization, and professional development for graduate students belonging to the Georgia Southern Department of Biology. To promote cross-departmental syn…",
+   "upcoming": 0
+  },
+  {
+   "name": "Biomedical Sciences Association of Armstrong",
+   "uri": "biomedical-sciences-association-of-armstrong",
+   "cats": [
+    "Academic",
+    "Armstrong Campus",
+    "Professional"
+   ],
+   "members": 4,
+   "meets": "",
+   "desc": "The organization works to offer academic support, provide encouragement, and prepare members for post graduate programs or careers through bi-weekly meetings, workshops, and peer-mentoring.",
    "upcoming": 0
   },
   {
@@ -2671,7 +2684,7 @@
     "Campus Department",
     "Statesboro Campus"
    ],
-   "members": 151,
+   "members": 150,
    "meets": "",
    "desc": "Our office is dedicated to helping students develop both in and out of the classroom through:LeadershipA strong co-curricular leadership program of workshops, seminars, conferences, and nationally recognized speakers.Co…",
    "upcoming": 0
