@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:57:22.355Z",
+ "generatedAt": "2026-12-09T22:28:37.967Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -833,7 +833,7 @@
     "Social Fraternities and Sororities",
     "Armstrong Campus"
    ],
-   "members": 12,
+   "members": 10,
    "meets": "4:30pm · On-Campus",
    "desc": "Social Fraternities and Sororities | Armstrong CampusThe National Panhellenic Conference is the umbrella group for 26 national sororities. The Armstrong Panhellenic Council consists of two Panhellenic Chapters: Alpha Si…",
    "upcoming": 0
@@ -1159,7 +1159,7 @@
     "Campus Department",
     "Campus Department Sponsored"
    ],
-   "members": 5,
+   "members": 6,
    "meets": "",
    "desc": "The Department of English at Georgia Southern University offers undergraduate degrees of a major and a minor in English. We seek to motivate our students for the pursuit of academic excellence and cultivate in them the…",
    "upcoming": 4
@@ -1547,7 +1547,7 @@
     "Academic",
     "Statesboro Campus"
    ],
-   "members": 70,
+   "members": 71,
    "meets": "5:30-6:30 · PCOB 1104",
    "desc": "The Finance Association is a group for both finance majors and those interested in learning more about financial markets and careers in finance. The Finance Association focuses on giving students a place to network and…",
    "upcoming": 0
@@ -3213,6 +3213,18 @@
    "members": 24,
    "meets": "5:00 pm · Virtual",
    "desc": "Psi Chi is the International Honor Society in Psychology, founded in 1929 for the purposes of encouraging, stimulating, and maintaining excellence in scholarship, and advancing the science of psychology. Membership is o…",
+   "upcoming": 0
+  },
+  {
+   "name": "PsychHer",
+   "uri": "psychher",
+   "cats": [
+    "Peer Mentorship",
+    "Diversity Education and Advocacy"
+   ],
+   "members": 2,
+   "meets": "6:00 PM · Interdisciplinary Building",
+   "desc": "Psych Her is a supportive community at Georgia Southern University established to uplift women of color interested in psychology and mental health. We bridge the gap between academic ambition and career readiness by off…",
    "upcoming": 0
   },
   {
