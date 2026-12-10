@@ -1,61 +1,7 @@
 {
- "generatedAt": "2026-12-10T10:57:36.521Z",
+ "generatedAt": "2026-12-10T16:53:14.725Z",
  "source": "Localist API + Eagle Engage (100) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54664815578925-54674382149752",
-   "title": "Performing Arts Center Food Drive",
-   "start": "2026-12-10T05:00:00.000Z",
-   "end": "2026-12-10T06:00:00.000Z",
-   "allDay": true,
-   "location": "Performing Arts Center (PAC), Ticket Office",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
-   "types": [
-    "Outreach / Community Education"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "education",
-    "arts",
-    "food",
-    "service"
-   ],
-   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "cah",
-    "coe"
-   ]
-  },
-  {
-   "id": "51276827316642-51276827317667",
-   "title": "Visit Enchanting Christmas Markets | Georgia Southern Alumni and Friends Travel Program",
-   "start": "2026-12-10T05:00:00.000Z",
-   "end": "2026-12-10T06:00:00.000Z",
-   "allDay": true,
-   "location": "Germany, France, and Switzerland",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/visit-enchanting-christmas-markets-georgia-southern-alumni-and-friends-travel-program",
-   "types": [
-    "Arts, Culture and Entertainment",
-    "University Advancement",
-    "Alumni"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "arts"
-   ],
-   "desc": "Join Georgia Southern Alumni and Friends at the Enchanting Christmas Markets December 10 – 18, 2026! Discover the holiday spirit throughout Germany, France, and Switzerland on a festive tour of Christmas markets. Immerse yourself in the traditions and joys of the season across the region’s most enchanting destinations…",
-   "free": false,
-   "colleges": [
-    "cah"
-   ]
-  },
   {
    "id": "54487402753735-54487402799845",
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
