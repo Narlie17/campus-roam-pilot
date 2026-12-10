@@ -1,103 +1,7 @@
 {
- "generatedAt": "2026-12-09T22:28:37.538Z",
+ "generatedAt": "2026-12-10T05:02:41.896Z",
  "source": "Localist API + Eagle Engage (100) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402797796",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-09T14:00:00.000Z",
-   "end": "2026-12-09T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54674322552147-54674342987314",
-   "title": "Fall 2026 Graduate Commencement - Statesboro",
-   "start": "2026-12-09T18:00:00.000Z",
-   "end": "2026-12-09T19:00:00.000Z",
-   "allDay": false,
-   "location": "Jack and Ruth Ann Hill Convocation Center",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-graduate-commencement-statesboro",
-   "types": [
-    "Academic Calendar / University Closures"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Ceremony for all graduate students in all colleges, any campus, hosted at the Jack and Ruth Ann Hill Convocation Center in Statesboro.",
-   "free": false,
-   "colleges": [
-    "grad"
-   ]
-  },
-  {
-   "id": "54291915149597-54291915150622",
-   "title": "Santa GUS - Savannah 2026",
-   "start": "2026-12-09T23:00:00.000Z",
-   "end": "2026-12-10T01:00:00.000Z",
-   "allDay": false,
-   "location": "Burnett Hall, Armstrong Campus",
-   "campus": "armstrong",
-   "url": "https://calendar.georgiasouthern.edu/event/santa-gus-savannah-2026",
-   "types": [
-    "University Advancement",
-    "Alumni"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "animals",
-    "service"
-   ],
-   "desc": "Capture The Magic: Take Holiday Photos with Santa GUS Don't miss this yearly tradition with everyone's favorite Eagle, GUS. Learn more: https://www.givecampus.com/s/hnw3zu Santa GUS will greet his friends of all ages for festive pictures. Light refreshments will be available. Registration closes Wednesday, December 2.…",
-   "free": false,
-   "lat": 31.98152,
-   "lon": -81.162788,
-   "colleges": []
-  },
-  {
-   "id": "52613453170650-52613453180904",
-   "title": "SHRM Certification Prep+",
-   "start": "2026-12-09T23:00:00.000Z",
-   "end": "2026-12-10T02:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/shrm-certification-prep",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "leadership"
-   ],
-   "desc": "Earning your SHRM-CP or SHRM-SCP credential sets you apart as an expert in the HR field and a strategic partner in your organization. This program is designed to help you: Deepen your HR knowledge and leadership skills Increase your chances of passing the SHRM-CP or SHRM-SCP exam Strengthen your value and impact in to…",
-   "free": false,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382149752",
    "title": "Performing Arts Center Food Drive",
@@ -745,14 +649,14 @@
    "colleges": []
   },
   {
-   "id": "53947658153382-53947658154407",
+   "id": "53931616462810-53931616463835",
    "title": "Jim Curry presents John Denver’s: A Rocky Mountain Christmas",
    "start": "2026-12-16T00:30:00.000Z",
    "end": "2026-12-16T01:30:00.000Z",
    "allDay": false,
    "location": "Performing Arts Center (PAC)",
    "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas-8431",
+   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas",
    "types": [
     "Arts, Culture and Entertainment"
    ],
@@ -3559,6 +3463,34 @@
    "orgUri": "university-programming-board-statesboro-campus-4",
    "colleges": [
     "cah"
+   ]
+  },
+  {
+   "id": "54487402753735-54487402879776",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-07T14:00:00.000Z",
+   "end": "2027-02-07T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
    ]
   }
  ]
