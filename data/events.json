@@ -1,83 +1,7 @@
 {
- "generatedAt": "2026-12-10T22:33:04.400Z",
+ "generatedAt": "2026-12-11T04:56:09.448Z",
  "source": "Localist API + Eagle Engage (100) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54487402753735-54487402799845",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-10T14:00:00.000Z",
-   "end": "2026-12-10T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
-  {
-   "id": "54674299961115-54674320474678",
-   "title": "Fall 2026 Undergraduate Commencement - Statesboro",
-   "start": "2026-12-10T18:00:00.000Z",
-   "end": "2026-12-10T19:00:00.000Z",
-   "allDay": false,
-   "location": "Allen E. Paulson Stadium (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/fall-2026-undergraduate-commencement-statesboro",
-   "types": [
-    "Academic Calendar / University Closures"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [],
-   "desc": "Ceremony for undergraduate students in all colleges, any campus, hosted at Paulson Stadium in Statesboro.",
-   "free": false,
-   "lat": 32.412158,
-   "lon": -81.783155,
-   "colleges": [
-    "grad"
-   ]
-  },
-  {
-   "id": "54291926390815-54291926392864",
-   "title": "Santa GUS - Statesboro 2026",
-   "start": "2026-12-10T23:00:00.000Z",
-   "end": "2026-12-11T01:00:00.000Z",
-   "allDay": false,
-   "location": "Bishop Alumni Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/santa-gus-statesboro-2026",
-   "types": [
-    "University Advancement",
-    "Alumni"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "animals",
-    "service"
-   ],
-   "desc": "Capture The Magic: Take Holiday Photos with Santa GUS Don't miss this yearly tradition with everyone's favorite Eagle, GUS. Learn more here: https://www.givecampus.com/s/5zk3cw Santa GUS will greet his friends of all ages for festive pictures. Light refreshments will be available. Registration closes Thursday, Decembe…",
-   "free": false,
-   "lat": 32.414551,
-   "lon": -81.790802,
-   "colleges": []
-  },
   {
    "id": "54664815578925-54674382150777",
    "title": "Performing Arts Center Food Drive",
@@ -595,14 +519,14 @@
    "colleges": []
   },
   {
-   "id": "53931616462810-53931616463835",
+   "id": "53947658153382-53947658154407",
    "title": "Jim Curry presents John Denver’s: A Rocky Mountain Christmas",
    "start": "2026-12-16T00:30:00.000Z",
    "end": "2026-12-16T01:30:00.000Z",
    "allDay": false,
    "location": "Performing Arts Center (PAC)",
    "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas",
+   "url": "https://calendar.georgiasouthern.edu/event/jim-curry-presents-john-denvers-a-rocky-mountain-christmas-8431",
    "types": [
     "Arts, Culture and Entertainment"
    ],
@@ -3416,6 +3340,34 @@
    "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
    "start": "2027-02-07T14:00:00.000Z",
    "end": "2027-02-07T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "54487402753735-54487402880801",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-08T14:00:00.000Z",
+   "end": "2027-02-08T19:30:00.000Z",
    "allDay": false,
    "location": "Nessmith-Lane Center (Statesboro Campus)",
    "campus": "statesboro",
