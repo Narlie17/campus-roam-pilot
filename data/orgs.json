@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T04:56:09.956Z",
+ "generatedAt": "2026-12-12T02:32:40.954Z",
  "source": "Eagle Engage (https://georgiasouthern.presence.io)",
  "base": "https://georgiasouthern.presence.io",
  "orgs": [
@@ -821,7 +821,7 @@
     "Campus Department Sponsored",
     "Campus Department"
    ],
-   "members": 328,
+   "members": 327,
    "meets": "",
    "desc": "The College of Science and Mathematics strives for excellence and innovation in undergraduate and graduate research, teaching practice, and service to our community. With an emphasis on high-impact teaching strategies,…",
    "upcoming": 0
@@ -857,7 +857,7 @@
     "Service",
     "Professional"
    ],
-   "members": 37,
+   "members": 38,
    "meets": "6:00PM · On-Campus",
    "desc": "The Georgia Southern Chapter of Collegiate 100 is an organization that is chartered under the 100 Black Men of Savannah. We are nonprofit organization that focuses on grooming and educating our youth in professional dev…",
    "upcoming": 0
@@ -2542,7 +2542,7 @@
     "Cultural",
     "Professional"
    ],
-   "members": 56,
+   "members": 57,
    "meets": "6:00 PM -7:30 PM · On-Campus",
    "desc": "The National Society of Black Women in Medicine (NSBWM) is a dynamic organization founded in 2017 at Florida State University by Amber Balkcom and Ashlei Phillips. NSBWM aims to enhance the recruitment and retention of…",
    "upcoming": 0
@@ -2727,7 +2727,7 @@
    "members": 30,
    "meets": "",
    "desc": "The Office of Student Activities supports the mission of Georgia Southern University by providing and enhancing diverse involvement opportunities beyond the classroom. In a student-centered and engaging environment, we…",
-   "upcoming": 10
+   "upcoming": 11
   },
   {
    "name": "Office of Student Conduct",
@@ -4010,7 +4010,7 @@
    "cats": [
     "Statesboro Campus"
    ],
-   "members": 70,
+   "members": 69,
    "meets": "",
    "desc": "",
    "upcoming": 0

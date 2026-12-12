@@ -1,89 +1,7 @@
 {
- "generatedAt": "2026-12-11T04:56:09.448Z",
- "source": "Localist API + Eagle Engage (100) · https://calendar.georgiasouthern.edu",
+ "generatedAt": "2026-12-12T02:32:40.588Z",
+ "source": "Localist API + Eagle Engage (101) · https://calendar.georgiasouthern.edu",
  "events": [
-  {
-   "id": "54664815578925-54674382150777",
-   "title": "Performing Arts Center Food Drive",
-   "start": "2026-12-11T05:00:00.000Z",
-   "end": "2026-12-11T06:00:00.000Z",
-   "allDay": true,
-   "location": "Performing Arts Center (PAC), Ticket Office",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/performing-arts-center-food-drive",
-   "types": [
-    "Outreach / Community Education"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "education",
-    "arts",
-    "food",
-    "service"
-   ],
-   "desc": "Join the Georgia Southern University Performing Arts Center for their annual food drive benefitting the Statesboro Food Bank. Bring unexpired, non-perishable food items to the PAC Ticket Office for drop-off.",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "cah",
-    "coe"
-   ]
-  },
-  {
-   "id": "51276827316642-51276827319716",
-   "title": "Visit Enchanting Christmas Markets | Georgia Southern Alumni and Friends Travel Program",
-   "start": "2026-12-11T05:00:00.000Z",
-   "end": "2026-12-11T06:00:00.000Z",
-   "allDay": true,
-   "location": "Germany, France, and Switzerland",
-   "campus": "",
-   "url": "https://calendar.georgiasouthern.edu/event/visit-enchanting-christmas-markets-georgia-southern-alumni-and-friends-travel-program",
-   "types": [
-    "Arts, Culture and Entertainment",
-    "University Advancement",
-    "Alumni"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "arts"
-   ],
-   "desc": "Join Georgia Southern Alumni and Friends at the Enchanting Christmas Markets December 10 – 18, 2026! Discover the holiday spirit throughout Germany, France, and Switzerland on a festive tour of Christmas markets. Immerse yourself in the traditions and joys of the season across the region’s most enchanting destinations…",
-   "free": false,
-   "colleges": [
-    "cah"
-   ]
-  },
-  {
-   "id": "54487402753735-54487402800870",
-   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
-   "start": "2026-12-11T14:00:00.000Z",
-   "end": "2026-12-11T19:30:00.000Z",
-   "allDay": false,
-   "location": "Nessmith-Lane Center (Statesboro Campus)",
-   "campus": "statesboro",
-   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
-   "types": [
-    "Conferences and Workshops"
-   ],
-   "depts": [],
-   "source": "calendar",
-   "tags": [
-    "academic",
-    "career",
-    "business",
-    "tech"
-   ],
-   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
-   "free": false,
-   "lat": 32.420313,
-   "lon": -81.783089,
-   "colleges": [
-    "parker"
-   ]
-  },
   {
    "id": "54664815578925-54674382152826",
    "title": "Performing Arts Center Food Drive",
@@ -2653,6 +2571,34 @@
    ]
   },
   {
+   "id": "engage-soar-like-an-eagle-iceless-skating-event",
+   "title": "Soar Like an Eagle Iceless Skating Event",
+   "start": "2027-01-29T23:00:28.000Z",
+   "end": "2027-01-30T02:00:00.000Z",
+   "allDay": false,
+   "location": "P6 Tennis Courts parking lot",
+   "campus": "other",
+   "url": "https://georgiasouthern.presence.io/event/soar-like-an-eagle-iceless-skating-event",
+   "types": [
+    "Art & Music"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "arts",
+    "music",
+    "dance",
+    "clubsports"
+   ],
+   "desc": "Ready to glide into an unforgettable night of fun? Grab your friends and head to the Soar Like an Eagle Iceless Skating Night for an exciting winter-themed experience right on campus! Enjoy the thrill of skating on a state-of-the-art synthetic rink, dance to great music, snap photos under the lights, and make memories…",
+   "free": null,
+   "org": "Office of Student Activities",
+   "orgUri": "office-of-student-activities-3",
+   "colleges": [
+    "cah"
+   ]
+  },
+  {
    "id": "51276828211664-51276828212690",
    "title": "Visit Tropical Costa Rica | Georgia Southern Alumni and Friends Travel Program",
    "start": "2027-01-30T05:00:00.000Z",
@@ -3416,6 +3362,89 @@
    "org": "Student Government Association",
    "orgUri": "student-government-association-3",
    "colleges": []
+  },
+  {
+   "id": "54487402753735-54487402881826",
+   "title": "11th Annual Center for Sales Excellence Showcase Boot Camp Registration",
+   "start": "2027-02-09T14:00:00.000Z",
+   "end": "2027-02-09T19:30:00.000Z",
+   "allDay": false,
+   "location": "Nessmith-Lane Center (Statesboro Campus)",
+   "campus": "statesboro",
+   "url": "https://calendar.georgiasouthern.edu/event/11th-annual-center-for-sales-excellence-showcase-boot-camp-registration",
+   "types": [
+    "Conferences and Workshops"
+   ],
+   "depts": [],
+   "source": "calendar",
+   "tags": [
+    "academic",
+    "career",
+    "business",
+    "tech"
+   ],
+   "desc": "This year's Showcase Boot Camp will address the transition from the classroom to the boardroom with student sessions on crafting personal presentations for recruiters. In addition, attendees will have the opportunity to met with potential employers in a small-group setting. Register using the QR code in the image. ALL…",
+   "free": false,
+   "lat": 32.420313,
+   "lon": -81.783089,
+   "colleges": [
+    "parker"
+   ]
+  },
+  {
+   "id": "engage-fsl-hearts-healthy-connections",
+   "title": "FSL Hearts & Healthy Connections",
+   "start": "2027-02-09T16:00:00.000Z",
+   "end": "2027-02-09T18:00:00.000Z",
+   "allDay": false,
+   "location": "Student Union Porch",
+   "campus": "armstrong",
+   "url": "https://georgiasouthern.presence.io/event/fsl-hearts-healthy-connections",
+   "types": [
+    "Certificate: Community Engagement",
+    "Health & Wellness"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "writing",
+    "wellness",
+    "greek"
+   ],
+   "desc": "FSL Hearts & Healthy Connections is a Valentine's Day themed tabling event designed to promote healthy relationships, meaningful connections, and a welcoming fraternity and sorority community. Students will be invited to reflect on the qualities they value in relationships, friendships, and their campus community by w…",
+   "free": null,
+   "org": "Office of Fraternity and Sorority Life",
+   "orgUri": "office-of-fraternity-and-sorority-life",
+   "colleges": []
+  },
+  {
+   "id": "engage-the-nest-goes-to-mardi-gras",
+   "title": "The Nest Goes to Mardi Gras",
+   "start": "2027-02-10T00:00:09.000Z",
+   "end": "2027-02-10T02:30:00.000Z",
+   "allDay": false,
+   "location": "B324 JAM Gym",
+   "campus": "other",
+   "url": "https://georgiasouthern.presence.io/event/the-nest-goes-to-mardi-gras",
+   "types": [
+    "Art & Music",
+    "Free Stuff"
+   ],
+   "depts": [],
+   "source": "engage",
+   "tags": [
+    "arts",
+    "music",
+    "theatre",
+    "fitness"
+   ],
+   "desc": "The Nest Goes To Mardi Gras is a fun, festive event inspired by the excitement and traditions of mardi gras. Students will have the opportunity to enjoy a lively atmosphere filled with music , decorations and festive accessories. We will provide the students with colorful beaded necklaces and Mardi gras masks to wear…",
+   "free": null,
+   "org": "Office of Student Activities",
+   "orgUri": "office-of-student-activities-3",
+   "colleges": [
+    "cah"
+   ]
   }
  ]
 }
